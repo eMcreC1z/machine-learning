@@ -1,1 +1,210 @@
-[]
+[
+  {
+    "full_name": "vanshb03/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/vanshb03/Summer2027-Internships",
+    "description": "Collection of Summer, Fall, Spring 2027 tech internships!",
+    "language": "",
+    "stars": 9200,
+    "forks": 313,
+    "open_issues": 2,
+    "updated_at": "2026-11-30T23:40:47Z",
+    "pushed_at": "2026-12-01T00:47:01Z",
+    "topics": [
+      "fall-2025",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "job-search",
+      "job-search-tools",
+      "jobs",
+      "spring-2027",
+      "summer",
+      "summer-2027",
+      "university",
+      "winter-2026",
+      "winternship"
+    ],
+    "application_area": "医学影像",
+    "score": 30.0,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "llm",
+        "computer vision"
+      ],
+      "medical": [
+        "clinical",
+        "imaging",
+        "pathology"
+      ]
+    }
+  },
+  {
+    "full_name": "handsome-rich/Awesome-Auto-Research-Tools",
+    "name": "Awesome-Auto-Research-Tools",
+    "url": "https://github.com/handsome-rich/Awesome-Auto-Research-Tools",
+    "description": "A curated collection of automated research tools, covering literature search, paper reading, experiment management, and code generation to help researchers accelerate their workflow.",
+    "language": "Python",
+    "stars": 1315,
+    "forks": 97,
+    "open_issues": 11,
+    "updated_at": "2026-11-30T12:24:32Z",
+    "pushed_at": "2026-11-30T22:40:52Z",
+    "topics": [],
+    "application_area": "临床文本与大模型",
+    "score": 23.26,
+    "evidence_terms": {
+      "ml": [
+        "llm",
+        "nlp"
+      ],
+      "medical": [
+        "medicine"
+      ]
+    }
+  },
+  {
+    "full_name": "imteekay/machine-learning-research",
+    "name": "machine-learning-research",
+    "url": "https://github.com/imteekay/machine-learning-research",
+    "description": "✨ AI/ML Research",
+    "language": "Jupyter Notebook",
+    "stars": 456,
+    "forks": 53,
+    "open_issues": 0,
+    "updated_at": "2026-11-20T14:30:21Z",
+    "pushed_at": "2026-11-30T23:58:05Z",
+    "topics": [
+      "data-science",
+      "deep-learning",
+      "machine-learning",
+      "python",
+      "science"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 22.41,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence",
+        "computer vision"
+      ],
+      "medical": [
+        "clinical",
+        "cancer"
+      ]
+    }
+  },
+  {
+    "full_name": "fregu856/papers",
+    "name": "papers",
+    "url": "https://github.com/fregu856/papers",
+    "description": "I categorize, annotate and write comments for all research papers I read (600+ papers since 2018).",
+    "language": "",
+    "stars": 415,
+    "forks": 55,
+    "open_issues": 0,
+    "updated_at": "2026-11-10T10:14:41Z",
+    "pushed_at": "2026-11-29T16:25:51Z",
+    "topics": [
+      "computer-vision",
+      "deep-learning",
+      "machine-learning",
+      "papers"
+    ],
+    "application_area": "医学影像",
+    "score": 20.44,
+    "evidence_terms": {
+      "ml": [
+        "deep learning",
+        "foundation model"
+      ],
+      "medical": [
+        "medicine",
+        "clinical",
+        "pathology",
+        "survival"
+      ]
+    }
+  },
+  {
+    "full_name": "DereC4/internships-and-newgrad",
+    "name": "internships-and-newgrad",
+    "url": "https://github.com/DereC4/internships-and-newgrad",
+    "description": "I used this during college, to save time, so maybe it will help you too! My own aggregated, deduplicated list of 2027-2028 Tech Internships and New Grad positions.",
+    "language": "Go",
+    "stars": 139,
+    "forks": 2,
+    "open_issues": 2,
+    "updated_at": "2026-11-20T20:46:10Z",
+    "pushed_at": "2026-12-01T00:49:33Z",
+    "topics": [
+      "college",
+      "computer-science",
+      "cs-internship",
+      "data-science",
+      "hiring",
+      "intern",
+      "internship",
+      "internships",
+      "interviews",
+      "job",
+      "job-search",
+      "jobs",
+      "recruiting",
+      "software-internships",
+      "summer-2027",
+      "summer-internship",
+      "swe",
+      "swe-internships",
+      "university",
+      "ut-austin"
+    ],
+    "application_area": "医学影像",
+    "score": 14.67,
+    "evidence_terms": {
+      "ml": [
+        "machine learning"
+      ],
+      "medical": [
+        "patient"
+      ]
+    }
+  },
+  {
+    "full_name": "utkukose/ai-cardiology-tkd-NB-lecture",
+    "name": "ai-cardiology-tkd-NB-lecture",
+    "url": "https://github.com/utkukose/ai-cardiology-tkd-NB-lecture",
+    "description": "Artificial intelligence with Python for cardiologists, Turkish Society of Cardiology: 11 weeks of lecture pages, interactive labs, Jupyter notebooks and PDF notes. | Kardiyologlar için Python ile yapay zekâ, Türk Kardiyoloji Derneği: 11 haftalık ders sayfaları, etkileşimli lablar, Jupyter defterleri ve PDF ders notları.",
+    "language": "Jupyter Notebook",
+    "stars": 5,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-30T01:42:41Z",
+    "pushed_at": "2026-11-30T22:31:31Z",
+    "topics": [
+      "artificial-intelligence",
+      "cardiology",
+      "clinical-decision-support",
+      "deep-learning",
+      "derin-ogrenme",
+      "ecg",
+      "echocardiography",
+      "explainable-ai",
+      "kardiyoloji",
+      "machine-learning",
+      "makine-ogrenmesi",
+      "medical-ai",
+      "medical-education",
+      "prompt-engineering",
+      "python",
+      "saglikta-yapay-zeka",
+      "yapay-zeka"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 9.11
+  }
+]
