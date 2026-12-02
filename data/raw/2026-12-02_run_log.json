@@ -5,25 +5,25 @@
     "ok": true,
     "status": 200,
     "error": null,
-    "seconds": 3.32,
+    "seconds": 3.54,
     "query": "\"medical imaging\" \"deep learning\" in:name,description,readme stars:>5 pushed:>=2026-11-22"
   },
   {
     "source": "github",
     "url": "https://api.github.com/search/repositories?q=%22clinical+prediction%22+%22machine+learning%22+in%3Aname%2Cdescription%2Creadme+stars%3A%3E5+pushed%3A%3E%3D2026-11-22&sort=updated&order=desc&per_page=20",
-    "ok": false,
-    "status": 403,
-    "error": "HTTP 403: {\"message\":\"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)\",\"documentation_url\":\"https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting\"}\n",
-    "seconds": 1.83,
+    "ok": true,
+    "status": 200,
+    "error": null,
+    "seconds": 3.24,
     "query": "\"clinical prediction\" \"machine learning\" in:name,description,readme stars:>5 pushed:>=2026-11-22"
   },
   {
     "source": "github",
     "url": "https://api.github.com/search/repositories?q=%22radiomics%22+%22machine+learning%22+in%3Aname%2Cdescription%2Creadme+stars%3A%3E3+pushed%3A%3E%3D2026-11-22&sort=updated&order=desc&per_page=20",
-    "ok": false,
-    "status": 403,
-    "error": "HTTP 403: {\"message\":\"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)\",\"documentation_url\":\"https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting\"}\n",
-    "seconds": 1.81,
+    "ok": true,
+    "status": 200,
+    "error": null,
+    "seconds": 3.11,
     "query": "\"radiomics\" \"machine learning\" in:name,description,readme stars:>3 pushed:>=2026-11-22"
   },
   {
@@ -32,7 +32,7 @@
     "ok": false,
     "status": 403,
     "error": "HTTP 403: {\"message\":\"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)\",\"documentation_url\":\"https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting\"}\n",
-    "seconds": 1.81,
+    "seconds": 1.83,
     "query": "\"electronic health record\" \"machine learning\" in:name,description,readme pushed:>=2026-11-22"
   },
   {
@@ -41,35 +41,35 @@
     "ok": false,
     "status": 403,
     "error": "HTTP 403: {\"message\":\"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)\",\"documentation_url\":\"https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting\"}\n",
-    "seconds": 1.81,
+    "seconds": 1.8,
     "query": "\"bioinformatics\" \"machine learning\" in:name,description,readme stars:>5 pushed:>=2026-11-22"
   },
   {
     "source": "github",
     "url": "https://api.github.com/search/repositories?q=%22pathology%22+%22deep+learning%22+in%3Aname%2Cdescription%2Creadme+stars%3A%3E3+pushed%3A%3E%3D2026-11-22&sort=updated&order=desc&per_page=20",
-    "ok": true,
-    "status": 200,
-    "error": null,
-    "seconds": 3.18,
+    "ok": false,
+    "status": 403,
+    "error": "HTTP 403: {\"message\":\"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)\",\"documentation_url\":\"https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting\"}\n",
+    "seconds": 1.83,
     "query": "\"pathology\" \"deep learning\" in:name,description,readme stars:>3 pushed:>=2026-11-22"
   },
   {
     "source": "github",
     "url": "https://api.github.com/search/repositories?q=%22survival+analysis%22+%22machine+learning%22+%22medicine%22+in%3Aname%2Cdescription%2Creadme+pushed%3A%3E%3D2026-11-22&sort=updated&order=desc&per_page=20",
-    "ok": true,
-    "status": 200,
-    "error": null,
-    "seconds": 3.25,
+    "ok": false,
+    "status": 403,
+    "error": "HTTP 403: {\"message\":\"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)\",\"documentation_url\":\"https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting\"}\n",
+    "seconds": 1.8,
     "query": "\"survival analysis\" \"machine learning\" \"medicine\" in:name,description,readme pushed:>=2026-11-22"
   },
   {
     "source": "github_readme",
-    "url": "https://api.github.com/repos/vanshb03/Summer2027-Internships/readme",
+    "url": "https://api.github.com/repos/spmallick/learnopencv/readme",
     "ok": true,
     "status": 200,
     "error": null,
-    "seconds": 3.46,
-    "repo": "vanshb03/Summer2027-Internships"
+    "seconds": 2.88,
+    "repo": "spmallick/learnopencv"
   },
   {
     "source": "github_readme",
@@ -77,8 +77,17 @@
     "ok": true,
     "status": 200,
     "error": null,
-    "seconds": 2.08,
+    "seconds": 2.09,
     "repo": "Project-MONAI/MONAI"
+  },
+  {
+    "source": "github_readme",
+    "url": "https://api.github.com/repos/r0f1/datascience/readme",
+    "ok": true,
+    "status": 200,
+    "error": null,
+    "seconds": 3.03,
+    "repo": "r0f1/datascience"
   },
   {
     "source": "github_readme",
@@ -86,8 +95,17 @@
     "ok": true,
     "status": 200,
     "error": null,
-    "seconds": 2.91,
+    "seconds": 2.75,
     "repo": "NVIDIA/skills"
+  },
+  {
+    "source": "github_readme",
+    "url": "https://api.github.com/repos/uhub/awesome-matlab/readme",
+    "ok": true,
+    "status": 200,
+    "error": null,
+    "seconds": 3.39,
+    "repo": "uhub/awesome-matlab"
   },
   {
     "source": "github_readme",
@@ -95,26 +113,35 @@
     "ok": true,
     "status": 200,
     "error": null,
-    "seconds": 2.41,
+    "seconds": 2.45,
     "repo": "sunlabuiuc/PyHealth"
   },
   {
     "source": "github_readme",
-    "url": "https://api.github.com/repos/TissueImageAnalytics/tiatoolbox/readme",
+    "url": "https://api.github.com/repos/Vincentqyw/cv-arxiv-daily/readme",
     "ok": true,
     "status": 200,
     "error": null,
-    "seconds": 2.21,
-    "repo": "TissueImageAnalytics/tiatoolbox"
+    "seconds": 3.36,
+    "repo": "Vincentqyw/cv-arxiv-daily"
   },
   {
     "source": "github_readme",
-    "url": "https://api.github.com/repos/zapplyjobs/awesome-ml-internships-2027/readme",
+    "url": "https://api.github.com/repos/OmicsML/awesome-foundation-model-single-cell-papers/readme",
     "ok": true,
     "status": 200,
     "error": null,
-    "seconds": 2.93,
-    "repo": "zapplyjobs/awesome-ml-internships-2027"
+    "seconds": 3.28,
+    "repo": "OmicsML/awesome-foundation-model-single-cell-papers"
+  },
+  {
+    "source": "github_readme",
+    "url": "https://api.github.com/repos/SpikingChen/SNN-Daily-Arxiv/readme",
+    "ok": true,
+    "status": 200,
+    "error": null,
+    "seconds": 3.52,
+    "repo": "SpikingChen/SNN-Daily-Arxiv"
   },
   {
     "source": "github_readme",
@@ -122,8 +149,17 @@
     "ok": true,
     "status": 200,
     "error": null,
-    "seconds": 2.8,
+    "seconds": 2.9,
     "repo": "imteekay/machine-learning-research"
+  },
+  {
+    "source": "github_readme",
+    "url": "https://api.github.com/repos/fregu856/papers/readme",
+    "ok": true,
+    "status": 200,
+    "error": null,
+    "seconds": 3.62,
+    "repo": "fregu856/papers"
   },
   {
     "source": "github_readme",
@@ -131,8 +167,26 @@
     "ok": true,
     "status": 200,
     "error": null,
-    "seconds": 2.28,
+    "seconds": 2.1,
     "repo": "Trustworthy-AI-Group/Adversarial_Examples_Papers"
+  },
+  {
+    "source": "github_readme",
+    "url": "https://api.github.com/repos/kaapana/kaapana/readme",
+    "ok": true,
+    "status": 200,
+    "error": null,
+    "seconds": 2.27,
+    "repo": "kaapana/kaapana"
+  },
+  {
+    "source": "github_readme",
+    "url": "https://api.github.com/repos/ImagingDataCommons/highdicom/readme",
+    "ok": true,
+    "status": 200,
+    "error": null,
+    "seconds": 2.05,
+    "repo": "ImagingDataCommons/highdicom"
   },
   {
     "source": "github_readme",
@@ -140,8 +194,17 @@
     "ok": true,
     "status": 200,
     "error": null,
-    "seconds": 2.03,
+    "seconds": 2.01,
     "repo": "andrew/ultimate-awesome"
+  },
+  {
+    "source": "github_readme",
+    "url": "https://api.github.com/repos/AI-in-Transportation-Lab/awesome-jepa/readme",
+    "ok": true,
+    "status": 200,
+    "error": null,
+    "seconds": 2.75,
+    "repo": "AI-in-Transportation-Lab/awesome-jepa"
   },
   {
     "source": "github_readme",
@@ -158,71 +221,8 @@
     "ok": true,
     "status": 200,
     "error": null,
-    "seconds": 2.02,
+    "seconds": 2.05,
     "repo": "DIAGNijmegen/rse-grand-challenge"
-  },
-  {
-    "source": "github_readme",
-    "url": "https://api.github.com/repos/AI-in-Transportation-Lab/awesome-pinns/readme",
-    "ok": true,
-    "status": 200,
-    "error": null,
-    "seconds": 3.03,
-    "repo": "AI-in-Transportation-Lab/awesome-pinns"
-  },
-  {
-    "source": "github_readme",
-    "url": "https://api.github.com/repos/DereC4/internships-and-newgrad/readme",
-    "ok": true,
-    "status": 200,
-    "error": null,
-    "seconds": 3.63,
-    "repo": "DereC4/internships-and-newgrad"
-  },
-  {
-    "source": "github_readme",
-    "url": "https://api.github.com/repos/zapplyjobs/New-Grad-Data-Science-Jobs-2027/readme",
-    "ok": true,
-    "status": 200,
-    "error": null,
-    "seconds": 2.9,
-    "repo": "zapplyjobs/New-Grad-Data-Science-Jobs-2027"
-  },
-  {
-    "source": "github_readme",
-    "url": "https://api.github.com/repos/tagteam/riskRegression/readme",
-    "ok": true,
-    "status": 200,
-    "error": null,
-    "seconds": 2.14,
-    "repo": "tagteam/riskRegression"
-  },
-  {
-    "source": "github_readme",
-    "url": "https://api.github.com/repos/rainmana/awesome-rainmana/readme",
-    "ok": true,
-    "status": 200,
-    "error": null,
-    "seconds": 3.48,
-    "repo": "rainmana/awesome-rainmana"
-  },
-  {
-    "source": "github_readme",
-    "url": "https://api.github.com/repos/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-/readme",
-    "ok": true,
-    "status": 200,
-    "error": null,
-    "seconds": 3.03,
-    "repo": "mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-"
-  },
-  {
-    "source": "github_readme",
-    "url": "https://api.github.com/repos/benjaminzwhite/reasoning-models/readme",
-    "ok": true,
-    "status": 200,
-    "error": null,
-    "seconds": 3.07,
-    "repo": "benjaminzwhite/reasoning-models"
   },
   {
     "source": "pubmed_esearch",
@@ -230,7 +230,7 @@
     "ok": true,
     "status": 200,
     "error": null,
-    "seconds": 2.7
+    "seconds": 2.67
   },
   {
     "source": "pubmed_esummary",
@@ -238,14 +238,14 @@
     "ok": true,
     "status": 200,
     "error": null,
-    "seconds": 3.14
+    "seconds": 3.11
   },
   {
     "source": "crossref",
     "url": "https://api.crossref.org/works?query.title=machine+learning+artificial+intelligence+medicine+clinical+prediction+medical+imaging+bioinformatics&filter=from-pub-date%3A2026-11-22%2Cuntil-pub-date%3A2026-12-02%2Ctype%3Ajournal-article&rows=40&sort=published&order=desc",
-    "ok": true,
-    "status": 200,
-    "error": null,
-    "seconds": 3.58
+    "ok": false,
+    "status": null,
+    "error": "URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)'))",
+    "seconds": 5.03
   }
 ]

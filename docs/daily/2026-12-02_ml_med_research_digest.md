@@ -1,13 +1,13 @@
 # 医学机器学习自动整理日报 - 2026-12-02
 
-> 自动采集时间：2026-12-02 08:49:41。数据源包括 GitHub Search、PubMed E-utilities、Crossref。中科院分区、JCR Quartile、影响因子和期刊目录需按最新版官方目录人工复核。
+> 自动采集时间：2026-12-02 08:50:58。数据源包括 GitHub Search、PubMed E-utilities、Crossref。中科院分区、JCR Quartile、影响因子和期刊目录需按最新版官方目录人工复核。
 
 ## 今日概览
 
-- GitHub 项目候选：14 个
+- GitHub 项目候选：13 个
 - 论文候选：40 篇
 - 高影响/Q1候选论文：2 篇
-- 采集异常来源：4 个
+- 采集异常来源：5 个
 
 ## 采集限制
 
@@ -15,6 +15,7 @@
 - github: HTTP 403: {"message":"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more det...
 - github: HTTP 403: {"message":"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more det...
 - github: HTTP 403: {"message":"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more det...
+- crossref: URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)'))
 
 ## 优先关注 GitHub 项目
 
@@ -22,18 +23,17 @@
 | --- | --- | ---: | --- | --- | --- |
 | 1 | [sunlabuiuc/PyHealth](https://github.com/sunlabuiuc/PyHealth) | 1716 | 2026-12-01T20:27:25Z | 医学影像 | A deep learning toolkit for healthcare AI: EHR (MIMIC, eICU, OMOP), clinical text, signals and imaging. 30+ models, reproducible pipelines.；评分 34.25 |
 | 2 | [Project-MONAI/MONAI](https://github.com/Project-MONAI/MONAI) | 8889 | 2026-12-01T18:34:25Z | 医学影像 | AI Toolkit for Healthcare Imaging；评分 29.86 |
-| 3 | [vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships) | 9205 | 2026-12-01T20:15:25Z | 临床预测 | Collection of Summer, Fall, Spring 2027 tech internships!；评分 28.4 |
-| 4 | [TissueImageAnalytics/tiatoolbox](https://github.com/TissueImageAnalytics/tiatoolbox) | 570 | 2026-11-30T16:46:11Z | 医学影像 | Computational Pathology Toolbox developed by TIA Centre, University of Warwick.；评分 26.4 |
+| 3 | [r0f1/datascience](https://github.com/r0f1/datascience) | 4699 | 2026-11-28T17:27:40Z | 临床预测 | Curated list of Python resources for data science.；评分 28.95 |
+| 4 | [OmicsML/awesome-foundation-model-single-cell-papers](https://github.com/OmicsML/awesome-foundation-model-single-cell-papers) | 612 | 2026-12-01T07:03:49Z | 病理与组学 | 近期活跃项目；评分 27.51 |
 | 5 | [NVIDIA/skills](https://github.com/NVIDIA/skills) | 4280 | 2026-12-02T00:28:55Z | 病理与组学 | Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG... |
 | 6 | [imteekay/machine-learning-research](https://github.com/imteekay/machine-learning-research) | 457 | 2026-12-01T20:25:37Z | 综合医学机器学习 | ✨ AI/ML Research；评分 23.84 |
-| 7 | [mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skil...](https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-) | 36 | 2026-11-12T15:40:09Z | 医学影像 | 近期活跃项目；评分 20.99 |
-| 8 | [afni/afni](https://github.com/afni/afni) | 197 | 2026-11-22T16:30:08Z | 医学影像 | Official AFNI source and documentation；评分 19.45 |
-| 9 | [DIAGNijmegen/rse-grand-challenge](https://github.com/DIAGNijmegen/rse-grand-challenge) | 195 | 2026-11-12T14:23:26Z | 医学影像 | A platform for end-to-end development of machine learning solutions in biomedical imaging；评分 19.32 |
-| 10 | [tagteam/riskRegression](https://github.com/tagteam/riskRegression) | 59 | 2026-11-21T23:25:11Z | 临床预测 | R package for risk regression and prediction with censored data；评分 17.05 |
-| 11 | [DereC4/internships-and-newgrad](https://github.com/DereC4/internships-and-newgrad) | 139 | 2026-11-20T20:46:10Z | 医学影像 | I used this during college, to save time, so maybe it will help you too! My own aggregated, deduplicated list of 2027-2028 Tech Internships and New Grad positi... |
-| 12 | [utkukose/ai-cardiology-tkd-NB-lecture](https://github.com/utkukose/ai-cardiology-tkd-NB-lecture) | 5 | 2026-11-30T01:42:41Z | 综合医学机器学习 | Artificial intelligence with Python for cardiologists, Turkish Society of Cardiology: 11 weeks of lecture pages, interactive labs, Jupyter notebooks and PDF no... |
+| 7 | [kaapana/kaapana](https://github.com/kaapana/kaapana) | 280 | 2026-11-24T12:41:49Z | 医学影像 | Kaapana is an open source toolkit for state of the art platform provisioning in the field of medical data analysis. The applications comprise AI-based workflow... |
+| 8 | [ImagingDataCommons/highdicom](https://github.com/ImagingDataCommons/highdicom) | 246 | 2026-11-25T14:44:02Z | 医学影像 | High-level DICOM abstractions for the Python programming language；评分 23.44 |
+| 9 | [AI-in-Transportation-Lab/awesome-jepa](https://github.com/AI-in-Transportation-Lab/awesome-jepa) | 200 | 2026-11-29T15:19:16Z | 医学影像 | A carefully curated collection of high-quality tools, libraries, research papers, projects, and tutorials centered around Joint Embedding Predictive Architectu... |
+| 10 | [fregu856/papers](https://github.com/fregu856/papers) | 415 | 2026-11-10T10:14:41Z | 医学影像 | I categorize, annotate and write comments for all research papers I read (600+ papers since 2018).；评分 20.3 |
+| 11 | [afni/afni](https://github.com/afni/afni) | 197 | 2026-11-22T16:30:08Z | 医学影像 | Official AFNI source and documentation；评分 19.45 |
+| 12 | [DIAGNijmegen/rse-grand-challenge](https://github.com/DIAGNijmegen/rse-grand-challenge) | 195 | 2026-11-12T14:23:26Z | 医学影像 | A platform for end-to-end development of machine learning solutions in biomedical imaging；评分 19.32 |
 | 13 | [ANTsX/ANTsTorch](https://github.com/ANTsX/ANTsTorch) | 7 | 2026-11-09T23:43:00Z | 医学影像 | Processing and deep learning utilities for quantitative medical imaging with PyTorch；评分 8.62 |
-| 14 | [MedCAI/HE2FISH](https://github.com/MedCAI/HE2FISH) | 6 | 2026-08-31T14:34:00Z | 病理与组学 | [NPJ Digital Medicine 2026] Data-efficient deep learning for gene rearrangement status prediction using DLBCL pathology；评分 5.18 |
 
 ## 高水平论文候选
 
@@ -69,7 +69,7 @@
 
 ### 临床预测
 
-- 可复用项目：[vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships)，适合先看 README、数据要求、许可证和最近提交。
+- 可复用项目：[r0f1/datascience](https://github.com/r0f1/datascience)，适合先看 README、数据要求、许可证和最近提交。
 - 论文线索：Adoption and Acceptability of a Machine Learning-Based Risk Assessment Algorithm (CARES-ML) Among Perioperative Health Care Professionals: Qualitative Study.。优先核验研究设计、样本来源、外部验证和代码可得性。
 - 转化建议：把候选方法拆成数据来源、标签定义、模型、验证、统计报告和临床解释六个模块，先做小样本复现实验，再决定是否扩展到真实课题。
 
@@ -81,7 +81,7 @@
 
 ### 病理与组学
 
-- 可复用项目：[NVIDIA/skills](https://github.com/NVIDIA/skills)，适合先看 README、数据要求、许可证和最近提交。
+- 可复用项目：[OmicsML/awesome-foundation-model-single-cell-papers](https://github.com/OmicsML/awesome-foundation-model-single-cell-papers)，适合先看 README、数据要求、许可证和最近提交。
 - 转化建议：把候选方法拆成数据来源、标签定义、模型、验证、统计报告和临床解释六个模块，先做小样本复现实验，再决定是否扩展到真实课题。
 
 ### 综合医学机器学习
@@ -111,33 +111,33 @@
 
 ## 运行来源
 
-- github: OK; status=200; seconds=3.32
+- github: OK; status=200; seconds=3.54
+- github: OK; status=200; seconds=3.24
+- github: OK; status=200; seconds=3.11
 - github: FAILED; status=403; seconds=1.83
-- github: FAILED; status=403; seconds=1.81
-- github: FAILED; status=403; seconds=1.81
-- github: FAILED; status=403; seconds=1.81
-- github: OK; status=200; seconds=3.18
-- github: OK; status=200; seconds=3.25
-- github_readme: OK; status=200; seconds=3.46
-- github_readme: OK; status=200; seconds=2.08
-- github_readme: OK; status=200; seconds=2.91
-- github_readme: OK; status=200; seconds=2.41
-- github_readme: OK; status=200; seconds=2.21
-- github_readme: OK; status=200; seconds=2.93
-- github_readme: OK; status=200; seconds=2.8
-- github_readme: OK; status=200; seconds=2.28
-- github_readme: OK; status=200; seconds=2.03
-- github_readme: OK; status=200; seconds=2.23
-- github_readme: OK; status=200; seconds=2.02
+- github: FAILED; status=403; seconds=1.8
+- github: FAILED; status=403; seconds=1.83
+- github: FAILED; status=403; seconds=1.8
+- github_readme: OK; status=200; seconds=2.88
+- github_readme: OK; status=200; seconds=2.09
 - github_readme: OK; status=200; seconds=3.03
-- github_readme: OK; status=200; seconds=3.63
+- github_readme: OK; status=200; seconds=2.75
+- github_readme: OK; status=200; seconds=3.39
+- github_readme: OK; status=200; seconds=2.45
+- github_readme: OK; status=200; seconds=3.36
+- github_readme: OK; status=200; seconds=3.28
+- github_readme: OK; status=200; seconds=3.52
 - github_readme: OK; status=200; seconds=2.9
-- github_readme: OK; status=200; seconds=2.14
-- github_readme: OK; status=200; seconds=3.48
-- github_readme: OK; status=200; seconds=3.03
-- github_readme: OK; status=200; seconds=3.07
-- pubmed_esearch: OK; status=200; seconds=2.7
-- pubmed_esummary: OK; status=200; seconds=3.14
-- crossref: OK; status=200; seconds=3.58
+- github_readme: OK; status=200; seconds=3.62
+- github_readme: OK; status=200; seconds=2.1
+- github_readme: OK; status=200; seconds=2.27
+- github_readme: OK; status=200; seconds=2.05
+- github_readme: OK; status=200; seconds=2.01
+- github_readme: OK; status=200; seconds=2.75
+- github_readme: OK; status=200; seconds=2.23
+- github_readme: OK; status=200; seconds=2.05
+- pubmed_esearch: OK; status=200; seconds=2.67
+- pubmed_esummary: OK; status=200; seconds=3.11
+- crossref: FAILED; status=None; seconds=5.03
 
 本次运行已完成：2026-12-02_ml_med_research_digest.md
