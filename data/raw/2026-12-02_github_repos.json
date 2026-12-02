@@ -1,203 +1,126 @@
 [
   {
-    "full_name": "sunlabuiuc/PyHealth",
-    "name": "PyHealth",
-    "url": "https://github.com/sunlabuiuc/PyHealth",
-    "description": "A deep learning toolkit for healthcare AI: EHR (MIMIC, eICU, OMOP), clinical text, signals and imaging. 30+ models, reproducible pipelines.",
-    "language": "Python",
-    "stars": 1716,
-    "forks": 1017,
-    "open_issues": 167,
-    "updated_at": "2026-12-01T20:27:25Z",
-    "pushed_at": "2026-12-01T19:04:49Z",
+    "full_name": "vanshb03/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/vanshb03/Summer2027-Internships",
+    "description": "Collection of Summer, Fall, Spring 2027 tech internships!",
+    "language": "",
+    "stars": 9205,
+    "forks": 313,
+    "open_issues": 3,
+    "updated_at": "2026-12-01T20:15:25Z",
+    "pushed_at": "2026-12-02T00:40:01Z",
     "topics": [
-      "benchmark",
-      "clinical-data",
-      "clinical-nlp",
-      "clinical-research",
-      "data-mining",
-      "deep-learning",
-      "ehr",
-      "electronic-health-record",
-      "electronic-medical-record",
-      "healthcare",
-      "healthcare-ai",
-      "llm",
-      "machine-learning",
-      "medical-ai",
-      "medical-code",
-      "mimic-iii",
-      "mimic-iv",
-      "preprocessing",
-      "python",
-      "pytorch"
+      "fall-2025",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "job-search",
+      "job-search-tools",
+      "jobs",
+      "spring-2027",
+      "summer",
+      "summer-2027",
+      "university",
+      "winter-2026",
+      "winternship"
     ],
-    "application_area": "医学影像",
-    "score": 34.25,
+    "application_area": "临床预测",
+    "score": 28.4,
     "evidence_terms": {
       "ml": [
-        "deep learning",
-        "llm",
-        "nlp"
+        "machine learning",
+        "artificial intelligence",
+        "computer vision"
       ],
       "medical": [
-        "medical",
-        "clinical",
-        "patient",
-        "diagnosis",
-        "imaging",
-        "ehr"
+        "pathology"
       ]
     }
   },
   {
-    "full_name": "Project-MONAI/MONAI",
-    "name": "MONAI",
-    "url": "https://github.com/Project-MONAI/MONAI",
-    "description": "AI Toolkit for Healthcare Imaging",
-    "language": "Python",
-    "stars": 8889,
-    "forks": 1749,
-    "open_issues": 561,
-    "updated_at": "2026-12-01T18:34:25Z",
-    "pushed_at": "2026-12-01T19:50:57Z",
+    "full_name": "seandavi/awesome-single-cell",
+    "name": "awesome-single-cell",
+    "url": "https://github.com/seandavi/awesome-single-cell",
+    "description": "Community-curated list of software packages and data resources for single-cell, including RNA-seq, ATAC-seq, etc.",
+    "language": "",
+    "stars": 3899,
+    "forks": 1102,
+    "open_issues": 8,
+    "updated_at": "2026-12-01T15:54:19Z",
+    "pushed_at": "2026-12-01T23:20:15Z",
     "topics": [
-      "deep-learning",
-      "healthcare-imaging",
-      "medical-image-computing",
-      "medical-image-processing",
-      "monai",
-      "python3",
-      "pytorch"
+      "analysis-pipeline",
+      "atac-seq",
+      "awesome-list",
+      "bioinformatics",
+      "cell-clusters",
+      "cell-differentiation",
+      "cell-populations",
+      "clustering",
+      "data-integration",
+      "data-visualization",
+      "dimensionality-reduction",
+      "gene-expression",
+      "gene-expression-profiles",
+      "python",
+      "rna-seq-data",
+      "rna-seq-experiments",
+      "scrna-seq-data",
+      "single-cell",
+      "spatial-transcriptomics"
     ],
     "application_area": "医学影像",
-    "score": 29.86,
+    "score": 28.13,
+    "evidence_terms": {
+      "ml": [
+        "machine learning"
+      ],
+      "medical": [
+        "genomics"
+      ]
+    }
+  },
+  {
+    "full_name": "TissueImageAnalytics/tiatoolbox",
+    "name": "tiatoolbox",
+    "url": "https://github.com/TissueImageAnalytics/tiatoolbox",
+    "description": "Computational Pathology Toolbox developed by TIA Centre, University of Warwick.",
+    "language": "Python",
+    "stars": 570,
+    "forks": 118,
+    "open_issues": 12,
+    "updated_at": "2026-11-30T16:46:11Z",
+    "pushed_at": "2026-12-02T00:08:52Z",
+    "topics": [
+      "cell-classification",
+      "cell-segmentation",
+      "computational-pathology",
+      "deep-learning",
+      "digital-pathology",
+      "histopathology",
+      "image-analysis",
+      "machine-learning",
+      "medical-image-analysis",
+      "python",
+      "stain-normalization",
+      "tissue-analysis",
+      "tissue-segmentation",
+      "whole-slide-imaging"
+    ],
+    "application_area": "医学影像",
+    "score": 26.4,
     "evidence_terms": {
       "ml": [
         "deep learning"
       ],
       "medical": [
         "medical",
-        "clinical",
-        "imaging"
-      ]
-    }
-  },
-  {
-    "full_name": "r0f1/datascience",
-    "name": "datascience",
-    "url": "https://github.com/r0f1/datascience",
-    "description": "Curated list of Python resources for data science.",
-    "language": "",
-    "stars": 4699,
-    "forks": 724,
-    "open_issues": 5,
-    "updated_at": "2026-11-28T17:27:40Z",
-    "pushed_at": "2026-11-25T13:26:54Z",
-    "topics": [
-      "artificial-intelligence",
-      "awesome",
-      "awesome-list",
-      "bayes",
-      "data-analysis",
-      "data-mining",
-      "data-science",
-      "data-visualization",
-      "datascience",
-      "deep-learning",
-      "deeplearning",
-      "machine-learning",
-      "python",
-      "statistics"
-    ],
-    "application_area": "临床预测",
-    "score": 28.95,
-    "evidence_terms": {
-      "ml": [
-        "machine learning",
-        "deep learning",
-        "artificial intelligence"
-      ],
-      "medical": [
         "medicine",
-        "cancer",
-        "survival"
-      ]
-    }
-  },
-  {
-    "full_name": "OmicsML/awesome-foundation-model-single-cell-papers",
-    "name": "awesome-foundation-model-single-cell-papers",
-    "url": "https://github.com/OmicsML/awesome-foundation-model-single-cell-papers",
-    "description": "",
-    "language": "",
-    "stars": 612,
-    "forks": 68,
-    "open_issues": 0,
-    "updated_at": "2026-12-01T07:03:49Z",
-    "pushed_at": "2026-11-23T01:50:03Z",
-    "topics": [
-      "ai-virtual-cell",
-      "awesome-list",
-      "biological-foundation-model",
-      "large-language-models",
-      "single-cell-foundation-model",
-      "single-cell-multiomics",
-      "survey"
-    ],
-    "application_area": "病理与组学",
-    "score": 27.51,
-    "evidence_terms": {
-      "ml": [
-        "machine learning",
-        "foundation model",
-        "llm"
-      ],
-      "medical": [
-        "patient",
-        "pathology",
-        "genomics",
-        "omics",
-        "disease",
-        "cancer"
-      ]
-    }
-  },
-  {
-    "full_name": "NVIDIA/skills",
-    "name": "skills",
-    "url": "https://github.com/NVIDIA/skills",
-    "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
-    "language": "Python",
-    "stars": 4280,
-    "forks": 579,
-    "open_issues": 22,
-    "updated_at": "2026-12-02T00:28:55Z",
-    "pushed_at": "2026-12-01T22:41:36Z",
-    "topics": [
-      "agent-skills",
-      "agentic-ai",
-      "ai-agents",
-      "claude-code",
-      "codex",
-      "coding-agents",
-      "cuda",
-      "developer-tools",
-      "llm",
-      "omniverse",
-      "physical-ai",
-      "rag",
-      "robotics",
-      "simulation"
-    ],
-    "application_area": "病理与组学",
-    "score": 26.27,
-    "evidence_terms": {
-      "ml": [
-        "llm"
-      ],
-      "medical": [
-        "genomics"
+        "clinical",
+        "imaging",
+        "pathology"
       ]
     }
   },
@@ -235,222 +158,192 @@
     }
   },
   {
-    "full_name": "kaapana/kaapana",
-    "name": "kaapana",
-    "url": "https://github.com/kaapana/kaapana",
-    "description": "Kaapana is an open source toolkit for state of the art platform provisioning in the field of medical data analysis. The applications comprise AI-based workflows and federated learning scenarios with a focus on radiological and radiotherapeutic imaging. The name Kaapana comes from the Hawaiian word kaʻāpana, meaning \"distributor\" or \"part\".",
-    "language": "Python",
-    "stars": 280,
-    "forks": 68,
-    "open_issues": 1,
-    "updated_at": "2026-11-24T12:41:49Z",
-    "pushed_at": "2026-12-01T17:32:04Z",
-    "topics": [
-      "ai",
-      "cloud-computing",
-      "imaging",
-      "kubernetes",
-      "medical-image-processing",
-      "medical-imaging",
-      "platform"
-    ],
+    "full_name": "mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-",
+    "name": "LLMs-Universal-Life-Science-and-Clinical-Skills-",
+    "url": "https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-",
+    "description": "",
+    "language": "Jupyter Notebook",
+    "stars": 36,
+    "forks": 8,
+    "open_issues": 2,
+    "updated_at": "2026-11-12T15:40:09Z",
+    "pushed_at": "2026-12-01T14:26:05Z",
+    "topics": [],
     "application_area": "医学影像",
-    "score": 23.55,
+    "score": 20.99,
     "evidence_terms": {
       "ml": [
         "machine learning",
-        "deep learning",
-        "radiomics"
+        "llm",
+        "nlp"
       ],
       "medical": [
         "medical",
-        "clinical",
-        "imaging",
-        "cancer"
-      ]
-    }
-  },
-  {
-    "full_name": "ImagingDataCommons/highdicom",
-    "name": "highdicom",
-    "url": "https://github.com/ImagingDataCommons/highdicom",
-    "description": "High-level DICOM abstractions for the Python programming language",
-    "language": "Python",
-    "stars": 246,
-    "forks": 65,
-    "open_issues": 32,
-    "updated_at": "2026-11-25T14:44:02Z",
-    "pushed_at": "2026-11-30T01:54:49Z",
-    "topics": [
-      "dicom",
-      "numpy",
-      "pydicom",
-      "python3",
-      "typehints"
-    ],
-    "application_area": "医学影像",
-    "score": 23.44,
-    "evidence_terms": {
-      "ml": [
-        "machine learning",
-        "radiomics",
-        "computer vision"
-      ],
-      "medical": [
-        "clinical",
-        "radiology",
-        "imaging",
-        "pathology",
-        "cancer"
-      ]
-    }
-  },
-  {
-    "full_name": "AI-in-Transportation-Lab/awesome-jepa",
-    "name": "awesome-jepa",
-    "url": "https://github.com/AI-in-Transportation-Lab/awesome-jepa",
-    "description": "A carefully curated collection of high-quality tools, libraries, research papers, projects, and tutorials centered around Joint Embedding Predictive Architecture (JEPA).",
-    "language": "JavaScript",
-    "stars": 200,
-    "forks": 20,
-    "open_issues": 1,
-    "updated_at": "2026-11-29T15:19:16Z",
-    "pushed_at": "2026-12-01T15:06:51Z",
-    "topics": [],
-    "application_area": "医学影像",
-    "score": 22.91,
-    "evidence_terms": {
-      "ml": [
-        "deep learning",
-        "foundation model",
-        "llm"
-      ],
-      "medical": [
-        "clinical",
-        "patient",
-        "radiology",
-        "imaging",
-        "ehr"
-      ]
-    }
-  },
-  {
-    "full_name": "fregu856/papers",
-    "name": "papers",
-    "url": "https://github.com/fregu856/papers",
-    "description": "I categorize, annotate and write comments for all research papers I read (600+ papers since 2018).",
-    "language": "",
-    "stars": 415,
-    "forks": 55,
-    "open_issues": 0,
-    "updated_at": "2026-11-10T10:14:41Z",
-    "pushed_at": "2026-11-29T16:25:51Z",
-    "topics": [
-      "computer-vision",
-      "deep-learning",
-      "machine-learning",
-      "papers"
-    ],
-    "application_area": "医学影像",
-    "score": 20.3,
-    "evidence_terms": {
-      "ml": [
-        "deep learning",
-        "foundation model"
-      ],
-      "medical": [
         "medicine",
         "clinical",
-        "pathology",
+        "radiology",
+        "imaging",
+        "pathology"
+      ]
+    }
+  },
+  {
+    "full_name": "Beliavsky/Fortran-code-on-GitHub",
+    "name": "Fortran-code-on-GitHub",
+    "url": "https://github.com/Beliavsky/Fortran-code-on-GitHub",
+    "description": "Directory of Fortran codes on GitHub, arranged by topic",
+    "language": "",
+    "stars": 390,
+    "forks": 73,
+    "open_issues": 35,
+    "updated_at": "2026-12-01T20:47:16Z",
+    "pushed_at": "2026-12-01T20:25:41Z",
+    "topics": [
+      "cfd",
+      "earth-science",
+      "electronic-structure",
+      "finite-elements",
+      "fortran",
+      "linear-algebra",
+      "list",
+      "machine-learning",
+      "modern-fortran",
+      "numerical-integration",
+      "numerical-methods",
+      "numerical-optimization",
+      "nwp",
+      "quantum-chemistry",
+      "scientific-computing",
+      "statistics"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 19.97,
+    "evidence_terms": {
+      "ml": [
+        "machine learning"
+      ],
+      "medical": [
+        "medicine"
+      ]
+    }
+  },
+  {
+    "full_name": "tagteam/riskRegression",
+    "name": "riskRegression",
+    "url": "https://github.com/tagteam/riskRegression",
+    "description": "R package for risk regression and prediction with censored data",
+    "language": "R",
+    "stars": 59,
+    "forks": 27,
+    "open_issues": 0,
+    "updated_at": "2026-11-21T23:25:11Z",
+    "pushed_at": "2026-12-01T06:51:34Z",
+    "topics": [],
+    "application_area": "临床预测",
+    "score": 17.05,
+    "evidence_terms": {
+      "ml": [
+        "machine learning"
+      ],
+      "medical": [
+        "medical",
+        "medicine",
         "survival"
       ]
     }
   },
   {
-    "full_name": "afni/afni",
-    "name": "afni",
-    "url": "https://github.com/afni/afni",
-    "description": "Official AFNI source and documentation",
-    "language": "C",
-    "stars": 197,
-    "forks": 125,
-    "open_issues": 72,
-    "updated_at": "2026-11-22T16:30:08Z",
-    "pushed_at": "2026-12-01T23:52:26Z",
+    "full_name": "DereC4/internships-and-newgrad",
+    "name": "internships-and-newgrad",
+    "url": "https://github.com/DereC4/internships-and-newgrad",
+    "description": "I used this during college, to save time, so maybe it will help you too! My own aggregated, deduplicated list of 2027-2028 Tech Internships and New Grad positions.",
+    "language": "Go",
+    "stars": 139,
+    "forks": 2,
+    "open_issues": 2,
+    "updated_at": "2026-11-20T20:46:10Z",
+    "pushed_at": "2026-12-02T00:44:13Z",
     "topics": [
-      "anatomical-mri",
-      "dwi",
-      "fmri",
-      "fmri-analysis",
-      "fmri-data-analysis",
-      "mri",
-      "quality-control",
-      "statistical-inference",
-      "statistics",
-      "visualization"
+      "college",
+      "computer-science",
+      "cs-internship",
+      "data-science",
+      "hiring",
+      "intern",
+      "internship",
+      "internships",
+      "interviews",
+      "job",
+      "job-search",
+      "jobs",
+      "recruiting",
+      "software-internships",
+      "summer-2027",
+      "summer-internship",
+      "swe",
+      "swe-internships",
+      "university",
+      "ut-austin"
     ],
     "application_area": "医学影像",
-    "score": 19.45,
-    "evidence_terms": {
-      "ml": [
-        "deep learning"
-      ],
-      "medical": [
-        "medical",
-        "imaging"
-      ]
-    }
-  },
-  {
-    "full_name": "DIAGNijmegen/rse-grand-challenge",
-    "name": "rse-grand-challenge",
-    "url": "https://github.com/DIAGNijmegen/rse-grand-challenge",
-    "description": "A platform for end-to-end development of machine learning solutions in biomedical imaging",
-    "language": "Python",
-    "stars": 195,
-    "forks": 59,
-    "open_issues": 29,
-    "updated_at": "2026-11-12T14:23:26Z",
-    "pushed_at": "2026-12-01T21:27:04Z",
-    "topics": [
-      "ai",
-      "challenges",
-      "computer-vision",
-      "django",
-      "django-rest-framework",
-      "docker",
-      "machine-learning",
-      "medical-imaging",
-      "python",
-      "reproducible-research"
-    ],
-    "application_area": "医学影像",
-    "score": 19.32,
+    "score": 16.33,
     "evidence_terms": {
       "ml": [
         "machine learning",
-        "deep learning"
+        "artificial intelligence"
       ],
       "medical": [
         "medical",
-        "clinical",
-        "imaging"
+        "clinical"
       ]
     }
   },
   {
-    "full_name": "ANTsX/ANTsTorch",
-    "name": "ANTsTorch",
-    "url": "https://github.com/ANTsX/ANTsTorch",
-    "description": "Processing and deep learning utilities for quantitative medical imaging with PyTorch",
-    "language": "Python",
-    "stars": 7,
-    "forks": 7,
-    "open_issues": 3,
-    "updated_at": "2026-11-09T23:43:00Z",
-    "pushed_at": "2026-12-01T17:05:19Z",
+    "full_name": "utkukose/ai-cardiology-tkd-NB-lecture",
+    "name": "ai-cardiology-tkd-NB-lecture",
+    "url": "https://github.com/utkukose/ai-cardiology-tkd-NB-lecture",
+    "description": "Artificial intelligence with Python for cardiologists, Turkish Society of Cardiology: 11 weeks of lecture pages, interactive labs, Jupyter notebooks and PDF notes. | Kardiyologlar için Python ile yapay zekâ, Türk Kardiyoloji Derneği: 11 haftalık ders sayfaları, etkileşimli lablar, Jupyter defterleri ve PDF ders notları.",
+    "language": "Jupyter Notebook",
+    "stars": 5,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-30T01:42:41Z",
+    "pushed_at": "2026-12-01T18:19:30Z",
+    "topics": [
+      "artificial-intelligence",
+      "cardiology",
+      "clinical-decision-support",
+      "deep-learning",
+      "derin-ogrenme",
+      "ecg",
+      "echocardiography",
+      "explainable-ai",
+      "kardiyoloji",
+      "machine-learning",
+      "makine-ogrenmesi",
+      "medical-ai",
+      "medical-education",
+      "prompt-engineering",
+      "python",
+      "saglikta-yapay-zeka",
+      "yapay-zeka"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 8.97
+  },
+  {
+    "full_name": "MedCAI/HE2FISH",
+    "name": "HE2FISH",
+    "url": "https://github.com/MedCAI/HE2FISH",
+    "description": "[NPJ Digital Medicine 2026] Data-efficient deep learning for gene rearrangement status prediction using DLBCL pathology",
+    "language": "Jupyter Notebook",
+    "stars": 6,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-08-31T14:34:00Z",
+    "pushed_at": "2026-12-01T20:21:08Z",
     "topics": [],
-    "application_area": "医学影像",
-    "score": 8.62
+    "application_area": "病理与组学",
+    "score": 5.18
   }
 ]
