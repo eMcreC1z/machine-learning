@@ -1,0 +1,421 @@
+[
+  {
+    "full_name": "josephmisiti/awesome-machine-learning",
+    "name": "awesome-machine-learning",
+    "url": "https://github.com/josephmisiti/awesome-machine-learning",
+    "description": "A curated list of awesome Machine Learning frameworks, libraries and software.",
+    "language": "Python",
+    "stars": 74960,
+    "forks": 15712,
+    "open_issues": 45,
+    "updated_at": "2026-12-04T00:06:42Z",
+    "pushed_at": "2026-12-03T19:58:32Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 35.59,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "neural network",
+        "computer vision"
+      ],
+      "medical": [
+        "survival"
+      ]
+    }
+  },
+  {
+    "full_name": "sunlabuiuc/PyHealth",
+    "name": "PyHealth",
+    "url": "https://github.com/sunlabuiuc/PyHealth",
+    "description": "A deep learning toolkit for healthcare AI: EHR (MIMIC, eICU, OMOP), clinical text, signals and imaging. 30+ models, reproducible pipelines.",
+    "language": "Python",
+    "stars": 1717,
+    "forks": 1023,
+    "open_issues": 169,
+    "updated_at": "2026-12-03T05:05:06Z",
+    "pushed_at": "2026-12-03T17:52:41Z",
+    "topics": [
+      "benchmark",
+      "clinical-data",
+      "clinical-nlp",
+      "clinical-research",
+      "data-mining",
+      "deep-learning",
+      "ehr",
+      "electronic-health-record",
+      "electronic-medical-record",
+      "healthcare",
+      "healthcare-ai",
+      "llm",
+      "machine-learning",
+      "medical-ai",
+      "medical-code",
+      "mimic-iii",
+      "mimic-iv",
+      "preprocessing",
+      "python",
+      "pytorch"
+    ],
+    "application_area": "医学影像",
+    "score": 34.26,
+    "evidence_terms": {
+      "ml": [
+        "deep learning",
+        "llm",
+        "nlp"
+      ],
+      "medical": [
+        "medical",
+        "clinical",
+        "patient",
+        "diagnosis",
+        "imaging",
+        "ehr"
+      ]
+    }
+  },
+  {
+    "full_name": "SimplifyJobs/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+    "language": "Python",
+    "stars": 48548,
+    "forks": 3268,
+    "open_issues": 137,
+    "updated_at": "2026-12-03T23:40:02Z",
+    "pushed_at": "2026-12-04T00:32:19Z",
+    "topics": [
+      "data-science",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "interview-preparation",
+      "jobs",
+      "software-engineering",
+      "university"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 32.82,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence"
+      ],
+      "medical": [
+        "clinical"
+      ]
+    }
+  },
+  {
+    "full_name": "r0f1/datascience",
+    "name": "datascience",
+    "url": "https://github.com/r0f1/datascience",
+    "description": "Curated list of Python resources for data science.",
+    "language": "",
+    "stars": 4699,
+    "forks": 726,
+    "open_issues": 7,
+    "updated_at": "2026-11-28T17:27:40Z",
+    "pushed_at": "2026-11-25T13:26:54Z",
+    "topics": [
+      "artificial-intelligence",
+      "awesome",
+      "awesome-list",
+      "bayes",
+      "data-analysis",
+      "data-mining",
+      "data-science",
+      "data-visualization",
+      "datascience",
+      "deep-learning",
+      "deeplearning",
+      "machine-learning",
+      "python",
+      "statistics"
+    ],
+    "application_area": "临床预测",
+    "score": 28.67,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence"
+      ],
+      "medical": [
+        "medicine",
+        "cancer",
+        "survival"
+      ]
+    }
+  },
+  {
+    "full_name": "delibae/claude-prism",
+    "name": "claude-prism",
+    "url": "https://github.com/delibae/claude-prism",
+    "description": "An offline-first scientific writing workspace powered by Claude. LaTeX + Python + 100+ scientific skills all running locally.",
+    "language": "TypeScript",
+    "stars": 1868,
+    "forks": 182,
+    "open_issues": 24,
+    "updated_at": "2026-12-03T14:46:44Z",
+    "pushed_at": "2026-12-03T22:54:06Z",
+    "topics": [
+      "academic",
+      "ai",
+      "claude",
+      "claude-code",
+      "desktop-app",
+      "editor",
+      "latex",
+      "llm",
+      "offline",
+      "open-source",
+      "privacy",
+      "python",
+      "research",
+      "rust",
+      "scientific-writing",
+      "tauri",
+      "tectonic",
+      "zotero"
+    ],
+    "application_area": "病理与组学",
+    "score": 26.68,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "llm"
+      ],
+      "medical": [
+        "clinical",
+        "genomics",
+        "omics"
+      ]
+    }
+  },
+  {
+    "full_name": "albumentations-team/AlbumentationsX",
+    "name": "AlbumentationsX",
+    "url": "https://github.com/albumentations-team/AlbumentationsX",
+    "description": "Image augmentation for computer vision. AGPL-3.0-only or commercial licensing.",
+    "language": "Python",
+    "stars": 605,
+    "forks": 47,
+    "open_issues": 25,
+    "updated_at": "2026-12-02T08:28:19Z",
+    "pushed_at": "2026-12-03T22:09:10Z",
+    "topics": [
+      "3d",
+      "augmentation",
+      "bounding-box",
+      "computer-vision",
+      "data-augmentation",
+      "deep-learning",
+      "deeplearning",
+      "image-augmentation",
+      "image-classification",
+      "image-processing",
+      "image-segmentations",
+      "instance-segmentation",
+      "keypoint-detection",
+      "machine-learning",
+      "medical-imaging",
+      "object-detection",
+      "python",
+      "pytorch",
+      "segmentation",
+      "tensorflow"
+    ],
+    "application_area": "医学影像",
+    "score": 25.51,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "liliu-avril/Awesome-Segment-Anything",
+    "name": "Awesome-Segment-Anything",
+    "url": "https://github.com/liliu-avril/Awesome-Segment-Anything",
+    "description": "This repository is for the first comprehensive survey on Meta AI's Segment Anything Model (SAM).",
+    "language": "",
+    "stars": 1229,
+    "forks": 78,
+    "open_issues": 0,
+    "updated_at": "2026-11-29T20:35:43Z",
+    "pushed_at": "2026-12-02T01:47:17Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 24.23,
+    "evidence_terms": {
+      "ml": [
+        "artificial intelligence",
+        "foundation model",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "Harvard-Ophthalmology-AI-Lab/FairVision",
+    "name": "FairVision",
+    "url": "https://github.com/Harvard-Ophthalmology-AI-Lab/FairVision",
+    "description": "[IEEE Transactions on Pattern Analysis and Machine Intelligence 2026] FairVision: Equitable Deep Learning for Eye Disease Screening via Fair Identity Scaling",
+    "language": "Python",
+    "stars": 24,
+    "forks": 10,
+    "open_issues": 2,
+    "updated_at": "2026-12-03T19:28:23Z",
+    "pushed_at": "2026-12-03T19:31:39Z",
+    "topics": [],
+    "application_area": "综合医学机器学习",
+    "score": 13.15
+  },
+  {
+    "full_name": "AI-in-Cardiovascular-Medicine/QuadML",
+    "name": "QuadML",
+    "url": "https://github.com/AI-in-Cardiovascular-Medicine/QuadML",
+    "description": "QuadML: A General-Purpose, Open-Source Executable Machine Learning Framework for Tabular Data",
+    "language": "Python",
+    "stars": 3,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-12-03T09:52:19Z",
+    "pushed_at": "2026-12-03T09:58:24Z",
+    "topics": [
+      "clasificacion",
+      "clustering",
+      "machine-learning",
+      "machine-learning-algorithms",
+      "survival-analysis"
+    ],
+    "application_area": "临床预测",
+    "score": 9.21
+  },
+  {
+    "full_name": "Gundro1/radiomics_pipeline",
+    "name": "radiomics_pipeline",
+    "url": "https://github.com/Gundro1/radiomics_pipeline",
+    "description": "Reproducible PyRadiomics + survival-analysis pipeline predicting recurrence-free survival in head and neck cancer from FDG-PET/CT (HECKTOR 2025, 651 patients)",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-12-03T07:48:19Z",
+    "pushed_at": "2026-12-03T07:47:50Z",
+    "topics": [
+      "head-and-neck-cancer",
+      "medical-physics",
+      "pet-ct",
+      "pyradiomics",
+      "radiomics",
+      "survival-analysis"
+    ],
+    "application_area": "医学影像",
+    "score": 8.4
+  },
+  {
+    "full_name": "Prachee14/Comparative-Analysis-of-Survival-Models-Using-Multi-Omics-Data.-",
+    "name": "Comparative-Analysis-of-Survival-Models-Using-Multi-Omics-Data.-",
+    "url": "https://github.com/Prachee14/Comparative-Analysis-of-Survival-Models-Using-Multi-Omics-Data.-",
+    "description": "Writing Multi-omics survival prediction for kidney cancer (TCGA-KIRC) using statistical and machine learning models, including Cox, Lasso, Random Forest and Block Forest.",
+    "language": "",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-12-03T14:07:49Z",
+    "pushed_at": "2026-12-03T14:14:20Z",
+    "topics": [],
+    "application_area": "临床预测",
+    "score": 7.6
+  },
+  {
+    "full_name": "Nanboy-Ronan/awesome-medical-ai-papers",
+    "name": "awesome-medical-ai-papers",
+    "url": "https://github.com/Nanboy-Ronan/awesome-medical-ai-papers",
+    "description": "Curated medical AI and healthcare AI papers from major CS/AI conferences, with reproducible publication-share, ICLR decision-rate, and topic-trend studies for 2023–2025.",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-10T21:18:28Z",
+    "pushed_at": "2026-12-03T18:09:31Z",
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "brain-computer-interface",
+      "clinical-nlp",
+      "computational-pathology",
+      "conference-papers",
+      "cvpr",
+      "eeg",
+      "healthcare-ai",
+      "iclr",
+      "icml",
+      "medical-ai",
+      "medical-imaging",
+      "medical-llm",
+      "neurips",
+      "open-data",
+      "research-papers",
+      "research-trends"
+    ],
+    "application_area": "医学影像",
+    "score": 5.91
+  },
+  {
+    "full_name": "Sumitkc74/CarePolicyGuard",
+    "name": "CarePolicyGuard",
+    "url": "https://github.com/Sumitkc74/CarePolicyGuard",
+    "description": "Multi-agent AI system that checks patient records against Medicare coverage criteria (NCD/LCD) for prior-authorization review, with deterministic verification and calibrated human deferral.",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-19T23:18:37Z",
+    "pushed_at": "2026-12-03T21:30:20Z",
+    "topics": [
+      "fastapi",
+      "fhir",
+      "healthcare",
+      "llm-evaluation",
+      "medicare",
+      "multi-agent-ai",
+      "prior-authorization",
+      "python",
+      "rag"
+    ],
+    "application_area": "临床文本与大模型",
+    "score": 4.8
+  },
+  {
+    "full_name": "Sun-lab/STpath-CRC",
+    "name": "STpath-CRC",
+    "url": "https://github.com/Sun-lab/STpath-CRC",
+    "description": "Deep learning models for pathological images of colorectal cancer",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-09-16T00:47:31Z",
+    "pushed_at": "2026-12-03T21:42:16Z",
+    "topics": [],
+    "application_area": "综合医学机器学习",
+    "score": 1.0
+  }
+]
