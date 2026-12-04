@@ -1,6 +1,6 @@
 # 医学机器学习自动整理日报 - 2026-12-04
 
-> 自动采集时间：2026-12-04 08:45:15。数据源包括 GitHub Search、PubMed E-utilities、Crossref。中科院分区、JCR Quartile、影响因子和期刊目录需按最新版官方目录人工复核。
+> 自动采集时间：2026-12-04 08:46:32。数据源包括 GitHub Search、PubMed E-utilities、Crossref。中科院分区、JCR Quartile、影响因子和期刊目录需按最新版官方目录人工复核。
 
 ## 今日概览
 
@@ -105,33 +105,33 @@
 
 ## 运行来源
 
-- github: OK; status=200; seconds=3.58
-- github: OK; status=200; seconds=3.34
-- github: OK; status=200; seconds=3.2
-- github: OK; status=200; seconds=3.34
-- github: OK; status=200; seconds=3.5
-- github: OK; status=200; seconds=3.26
-- github: OK; status=200; seconds=3.44
-- github_readme: OK; status=200; seconds=3.31
-- github_readme: OK; status=200; seconds=3.47
-- github_readme: OK; status=200; seconds=3.55
-- github_readme: OK; status=200; seconds=3.57
-- github_readme: OK; status=200; seconds=3.06
-- github_readme: OK; status=200; seconds=3.39
-- github_readme: OK; status=200; seconds=3.02
-- github_readme: OK; status=200; seconds=2.35
-- github_readme: OK; status=200; seconds=2.13
-- github_readme: OK; status=200; seconds=3.36
-- github_readme: OK; status=200; seconds=2.47
-- github_readme: OK; status=200; seconds=3.43
-- github_readme: OK; status=200; seconds=3.37
-- github_readme: OK; status=200; seconds=3.47
+- github: OK; status=200; seconds=3.37
+- github: OK; status=200; seconds=3.29
+- github: OK; status=200; seconds=3.4
+- github: OK; status=200; seconds=3.25
+- github: OK; status=200; seconds=3.17
+- github: OK; status=200; seconds=3.18
+- github: OK; status=200; seconds=3.35
+- github_readme: OK; status=200; seconds=3.4
+- github_readme: OK; status=200; seconds=3.56
+- github_readme: OK; status=200; seconds=3.56
+- github_readme: OK; status=200; seconds=3.63
 - github_readme: OK; status=200; seconds=3.11
-- github_readme: OK; status=200; seconds=3.59
-- github_readme: OK; status=200; seconds=2.7
-- github_readme: OK; status=200; seconds=3.65
-- pubmed_esearch: OK; status=200; seconds=2.52
-- pubmed_esummary: OK; status=200; seconds=3.29
-- crossref: OK; status=200; seconds=3.93
+- github_readme: OK; status=200; seconds=3.42
+- github_readme: OK; status=200; seconds=3.04
+- github_readme: OK; status=200; seconds=2.25
+- github_readme: OK; status=200; seconds=2.07
+- github_readme: OK; status=200; seconds=3.4
+- github_readme: OK; status=200; seconds=2.74
+- github_readme: OK; status=200; seconds=3.34
+- github_readme: OK; status=200; seconds=3.4
+- github_readme: OK; status=200; seconds=3.29
+- github_readme: OK; status=200; seconds=3.08
+- github_readme: OK; status=200; seconds=3.55
+- github_readme: OK; status=200; seconds=2.41
+- github_readme: OK; status=200; seconds=3.42
+- pubmed_esearch: OK; status=200; seconds=2.49
+- pubmed_esummary: OK; status=200; seconds=3.2
+- crossref: OK; status=200; seconds=3.72
 
 本次运行已完成：2026-12-04_ml_med_research_digest.md
