@@ -1,29 +1,33 @@
 # 医学机器学习自动整理日报 - 2026-12-05
 
-> 自动采集时间：2026-12-05 09:56:36。数据源包括 GitHub Search、PubMed E-utilities、Crossref。中科院分区、JCR Quartile、影响因子和期刊目录需按最新版官方目录人工复核。
+> 自动采集时间：2026-12-05 10:00:31。数据源包括 GitHub Search、PubMed E-utilities、Crossref。中科院分区、JCR Quartile、影响因子和期刊目录需按最新版官方目录人工复核。
 
 ## 今日概览
 
-- GitHub 项目候选：0 个
+- GitHub 项目候选：15 个
 - 论文候选：40 篇
 - 高影响/Q1候选论文：2 篇
-- 采集异常来源：7 个
-
-## 采集限制
-
-- github: HTTP 403: {"message":"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more det...
-- github: HTTP 403: {"message":"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more det...
-- github: HTTP 403: {"message":"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more det...
-- github: HTTP 403: {"message":"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more det...
-- github: HTTP 403: {"message":"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more det...
-- github: HTTP 403: {"message":"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more det...
-- github: HTTP 403: {"message":"API rate limit exceeded for 166.0.132.93. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more det...
+- 采集异常来源：0 个
 
 ## 优先关注 GitHub 项目
 
 | 排名 | 项目 | Stars | 最近更新 | 方向 | 推荐理由 |
 | --- | --- | ---: | --- | --- | --- |
-| - | 未采集到项目 | - | - | - | 查看日志并扩大关键词或配置 GITHUB_TOKEN |
+| 1 | [sunlabuiuc/PyHealth](https://github.com/sunlabuiuc/PyHealth) | 1720 | 2026-12-04T22:42:20Z | 医学影像 | A deep learning toolkit for healthcare AI: EHR (MIMIC, eICU, OMOP), clinical text, signals and imaging. 30+ models, reproducible pipelines.；评分 34.26 |
+| 2 | [SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships) | 48561 | 2026-12-05T01:53:46Z | 综合医学机器学习 | Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.；评分 33.... |
+| 3 | [r0f1/datascience](https://github.com/r0f1/datascience) | 4698 | 2026-12-04T18:55:15Z | 临床预测 | Curated list of Python resources for data science.；评分 29.38 |
+| 4 | [vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships) | 9218 | 2026-12-05T01:22:02Z | 医学影像 | Collection of Summer, Fall, Spring 2027 tech internships!；评分 26.4 |
+| 5 | [NVIDIA/skills](https://github.com/NVIDIA/skills) | 4336 | 2026-12-04T18:51:28Z | 病理与组学 | Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG... |
+| 6 | [zhao62/Deep-Residual-Shrinkage-Networks](https://github.com/zhao62/Deep-Residual-Shrinkage-Networks) | 505 | 2026-12-04T14:11:14Z | 医学影像 | [Official Paper & Code] Free Author's Manuscript & implementation for DRSN: "Deep Residual Shrinkage Networks for Fault Diagnosis" (IEEE Transactions on Indust... |
+| 7 | [liliu-avril/Awesome-Segment-Anything](https://github.com/liliu-avril/Awesome-Segment-Anything) | 1229 | 2026-11-29T20:35:43Z | 医学影像 | This repository is for the first comprehensive survey on Meta AI's Segment Anything Model (SAM).；评分 24.09 |
+| 8 | [imteekay/machine-learning-research](https://github.com/imteekay/machine-learning-research) | 457 | 2026-12-01T20:25:37Z | 综合医学机器学习 | ✨ AI/ML Research；评分 23.41 |
+| 9 | [fregu856/papers](https://github.com/fregu856/papers) | 415 | 2026-11-10T10:14:41Z | 医学影像 | I categorize, annotate and write comments for all research papers I read (600+ papers since 2018).；评分 19.87 |
+| 10 | [Beliavsky/Fortran-code-on-GitHub](https://github.com/Beliavsky/Fortran-code-on-GitHub) | 390 | 2026-12-01T20:47:16Z | 综合医学机器学习 | Directory of Fortran codes on GitHub, arranged by topic；评分 19.54 |
+| 11 | [AI-in-Cardiovascular-Medicine/QuadML](https://github.com/AI-in-Cardiovascular-Medicine/QuadML) | 3 | 2026-12-03T09:52:19Z | 临床预测 | QuadML: A General-Purpose, Open-Source Executable Machine Learning Framework for Tabular Data；评分 9.07 |
+| 12 | [Prachee14/Comparative-Analysis-of-Survival-Models-Using-Mul...](https://github.com/Prachee14/Comparative-Analysis-of-Survival-Models-Using-Multi-Omics-Data.-) | 0 | 2026-12-03T14:07:49Z | 临床预测 | Writing Multi-omics survival prediction for kidney cancer (TCGA-KIRC) using statistical and machine learning models, including Cox, Lasso, Random Forest and Bl... |
+| 13 | [Nanboy-Ronan/awesome-medical-ai-papers](https://github.com/Nanboy-Ronan/awesome-medical-ai-papers) | 0 | 2026-11-10T21:18:28Z | 医学影像 | Curated medical AI and healthcare AI papers from major CS/AI conferences, with reproducible publication-share, ICLR decision-rate, and topic-trend studies for... |
+| 14 | [Sumitkc74/CarePolicyGuard](https://github.com/Sumitkc74/CarePolicyGuard) | 0 | 2026-11-19T23:18:37Z | 临床文本与大模型 | Multi-agent AI system that checks patient records against Medicare coverage criteria (NCD/LCD) for prior-authorization review, with deterministic verification... |
+| 15 | [Sun-lab/STpath-CRC](https://github.com/Sun-lab/STpath-CRC) | 0 | 2026-09-16T00:47:31Z | 综合医学机器学习 | Deep learning models for pathological images of colorectal cancer；评分 1.0 |
 
 ## 高水平论文候选
 
@@ -54,26 +58,31 @@
 
 ### 临床文本与大模型
 
+- 可复用项目：[Sumitkc74/CarePolicyGuard](https://github.com/Sumitkc74/CarePolicyGuard)，适合先看 README、数据要求、许可证和最近提交。
 - 论文线索：Development and validation of an automatic reporting and diagnostic system for gastric magnifying image-enhanced endoscopy based on a multimodal large language model.。优先核验研究设计、样本来源、外部验证和代码可得性。
 - 转化建议：把候选方法拆成数据来源、标签定义、模型、验证、统计报告和临床解释六个模块，先做小样本复现实验，再决定是否扩展到真实课题。
 
 ### 临床预测
 
+- 可复用项目：[r0f1/datascience](https://github.com/r0f1/datascience)，适合先看 README、数据要求、许可证和最近提交。
 - 论文线索：Creating AI-Enabled All-Health Team Data Fabric (CAIDF): Protocol for a Multiple-Methods Study on Automated Multidisciplinary Discharge Summaries in High-Risk Patient Populations.。优先核验研究设计、样本来源、外部验证和代码可得性。
 - 转化建议：把候选方法拆成数据来源、标签定义、模型、验证、统计报告和临床解释六个模块，先做小样本复现实验，再决定是否扩展到真实课题。
 
 ### 医学影像
 
+- 可复用项目：[sunlabuiuc/PyHealth](https://github.com/sunlabuiuc/PyHealth)，适合先看 README、数据要求、许可证和最近提交。
 - 论文线索：An interpretable multimodal neuroimaging framework for Alzheimer's disease diagnosis with evidence-grounded personalized clinical reporting: a multi-cohort validation study.。优先核验研究设计、样本来源、外部验证和代码可得性。
 - 转化建议：把候选方法拆成数据来源、标签定义、模型、验证、统计报告和临床解释六个模块，先做小样本复现实验，再决定是否扩展到真实课题。
 
 ### 病理与组学
 
+- 可复用项目：[NVIDIA/skills](https://github.com/NVIDIA/skills)，适合先看 README、数据要求、许可证和最近提交。
 - 论文线索：A graded-autonomy framework for human oversight in the artificial intelligence-driven clinical laboratory.。优先核验研究设计、样本来源、外部验证和代码可得性。
 - 转化建议：把候选方法拆成数据来源、标签定义、模型、验证、统计报告和临床解释六个模块，先做小样本复现实验，再决定是否扩展到真实课题。
 
 ### 综合医学机器学习
 
+- 可复用项目：[SimplifyJobs/Summer2027-Internships](https://github.com/SimplifyJobs/Summer2027-Internships)，适合先看 README、数据要求、许可证和最近提交。
 - 论文线索：CAMPP: A benchmark for continuous evaluation of human phenotype prediction from shotgun metagenomic data.。优先核验研究设计、样本来源、外部验证和代码可得性。
 - 转化建议：把候选方法拆成数据来源、标签定义、模型、验证、统计报告和临床解释六个模块，先做小样本复现实验，再决定是否扩展到真实课题。
 
@@ -98,15 +107,33 @@
 
 ## 运行来源
 
-- github: FAILED; status=403; seconds=2.25
-- github: FAILED; status=403; seconds=1.87
-- github: FAILED; status=403; seconds=1.87
-- github: FAILED; status=403; seconds=1.85
-- github: FAILED; status=403; seconds=2.01
-- github: FAILED; status=403; seconds=1.91
-- github: FAILED; status=403; seconds=1.83
-- pubmed_esearch: OK; status=200; seconds=2.5
-- pubmed_esummary: OK; status=200; seconds=3.3
-- crossref: OK; status=200; seconds=4.46
+- github: OK; status=200; seconds=3.58
+- github: OK; status=200; seconds=3.28
+- github: OK; status=200; seconds=3.72
+- github: OK; status=200; seconds=3.56
+- github: OK; status=200; seconds=3.28
+- github: OK; status=200; seconds=3.27
+- github: OK; status=200; seconds=3.53
+- github_readme: OK; status=200; seconds=3.58
+- github_readme: OK; status=200; seconds=3.7
+- github_readme: OK; status=200; seconds=3.37
+- github_readme: OK; status=200; seconds=3.18
+- github_readme: OK; status=200; seconds=2.96
+- github_readme: OK; status=200; seconds=3.43
+- github_readme: OK; status=200; seconds=2.48
+- github_readme: OK; status=200; seconds=3.47
+- github_readme: OK; status=200; seconds=3.47
+- github_readme: OK; status=200; seconds=3.09
+- github_readme: OK; status=200; seconds=3.64
+- github_readme: OK; status=200; seconds=3.76
+- github_readme: OK; status=200; seconds=2.2
+- github_readme: OK; status=200; seconds=3.5
+- github_readme: OK; status=200; seconds=2.94
+- github_readme: OK; status=200; seconds=2.86
+- github_readme: OK; status=200; seconds=3.59
+- github_readme: OK; status=200; seconds=3.63
+- pubmed_esearch: OK; status=200; seconds=2.45
+- pubmed_esummary: OK; status=200; seconds=3.17
+- crossref: OK; status=200; seconds=3.68
 
 本次运行已完成：2026-12-05_ml_med_research_digest.md
