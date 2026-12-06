@@ -1,0 +1,259 @@
+[
+  {
+    "full_name": "SimplifyJobs/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+    "language": "Python",
+    "stars": 48572,
+    "forks": 3269,
+    "open_issues": 61,
+    "updated_at": "2026-12-06T05:12:32Z",
+    "pushed_at": "2026-12-06T05:02:01Z",
+    "topics": [
+      "data-science",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "interview-preparation",
+      "jobs",
+      "software-engineering",
+      "university"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 33.62,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence"
+      ],
+      "medical": [
+        "medical",
+        "clinical"
+      ]
+    }
+  },
+  {
+    "full_name": "mk-runner/Awesome-Radiology-Report-Generation",
+    "name": "Awesome-Radiology-Report-Generation",
+    "url": "https://github.com/mk-runner/Awesome-Radiology-Report-Generation",
+    "description": "paper list, dataset, and tools for radiology report generation",
+    "language": "",
+    "stars": 505,
+    "forks": 49,
+    "open_issues": 1,
+    "updated_at": "2026-11-29T09:36:04Z",
+    "pushed_at": "2026-12-06T05:23:05Z",
+    "topics": [
+      "medical-dataset",
+      "medical-vision-language-model",
+      "metrics",
+      "radiology-report-generation"
+    ],
+    "application_area": "医学影像",
+    "score": 29.71,
+    "evidence_terms": {
+      "ml": [
+        "artificial intelligence",
+        "foundation model",
+        "large language model",
+        "llm",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "medicine",
+        "clinical",
+        "radiology",
+        "imaging",
+        "pathology"
+      ]
+    }
+  },
+  {
+    "full_name": "liliu-avril/Awesome-Segment-Anything",
+    "name": "Awesome-Segment-Anything",
+    "url": "https://github.com/liliu-avril/Awesome-Segment-Anything",
+    "description": "This repository is for the first comprehensive survey on Meta AI's Segment Anything Model (SAM).",
+    "language": "",
+    "stars": 1230,
+    "forks": 78,
+    "open_issues": 0,
+    "updated_at": "2026-12-06T01:58:06Z",
+    "pushed_at": "2026-12-06T02:45:35Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 24.81,
+    "evidence_terms": {
+      "ml": [
+        "artificial intelligence",
+        "foundation model",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "zhuozhiyongde/Stargazer",
+    "name": "Stargazer",
+    "url": "https://github.com/zhuozhiyongde/Stargazer",
+    "description": "我在梦河边浣洗星星。",
+    "language": "",
+    "stars": 49,
+    "forks": 3,
+    "open_issues": 0,
+    "updated_at": "2026-12-01T00:10:06Z",
+    "pushed_at": "2026-12-06T05:11:32Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 18.78,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence",
+        "llm",
+        "neural network",
+        "nlp"
+      ],
+      "medical": [
+        "medical"
+      ]
+    }
+  },
+  {
+    "full_name": "wangqiannudt/nerf-arxiv-daily",
+    "name": "nerf-arxiv-daily",
+    "url": "https://github.com/wangqiannudt/nerf-arxiv-daily",
+    "description": "daily update NeRF releated paper on arxiv",
+    "language": "Python",
+    "stars": 212,
+    "forks": 7,
+    "open_issues": 2,
+    "updated_at": "2026-11-26T18:22:49Z",
+    "pushed_at": "2026-12-06T05:24:59Z",
+    "topics": [
+      "cv",
+      "nerf"
+    ],
+    "application_area": "医学影像",
+    "score": 16.18,
+    "evidence_terms": {
+      "ml": [
+        "foundation model"
+      ],
+      "medical": [
+        "survival"
+      ]
+    }
+  },
+  {
+    "full_name": "XuZikang/Awesome-MedIA-Fairness",
+    "name": "Awesome-MedIA-Fairness",
+    "url": "https://github.com/XuZikang/Awesome-MedIA-Fairness",
+    "description": "A collection of papers in fairness of medical image analysis",
+    "language": "Python",
+    "stars": 13,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-09T03:47:31Z",
+    "pushed_at": "2026-12-06T02:50:38Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 14.33,
+    "evidence_terms": {
+      "ml": [
+        "deep learning",
+        "foundation model",
+        "nlp"
+      ],
+      "medical": [
+        "medical",
+        "clinical",
+        "patient",
+        "imaging",
+        "ehr",
+        "hospital"
+      ]
+    }
+  },
+  {
+    "full_name": "AI-in-Transportation-Lab/awesome-kan",
+    "name": "awesome-kan",
+    "url": "https://github.com/AI-in-Transportation-Lab/awesome-kan",
+    "description": "A curated collection of KAN (Kolmogorov-Arnold Network) resources—libraries, projects, tutorials, papers, and more—for researchers and developers in the field.",
+    "language": "JavaScript",
+    "stars": 22,
+    "forks": 2,
+    "open_issues": 0,
+    "updated_at": "2026-11-25T03:34:53Z",
+    "pushed_at": "2026-12-06T04:45:44Z",
+    "topics": [
+      "kolmogorov-arnold-networks"
+    ],
+    "application_area": "医学影像",
+    "score": 14.19,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "neural network"
+      ],
+      "medical": [
+        "medical",
+        "survival"
+      ]
+    }
+  },
+  {
+    "full_name": "eldoary/Visionary-Training-Studio",
+    "name": "Visionary-Training-Studio",
+    "url": "https://github.com/eldoary/Visionary-Training-Studio",
+    "description": "Fast Track AI Model Training with Streamlit Vision to Production in 2026",
+    "language": "HTML",
+    "stars": 55,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-12T09:16:05Z",
+    "pushed_at": "2026-12-06T03:20:17Z",
+    "topics": [
+      "classification",
+      "classsifier",
+      "cnn",
+      "cnn-classification",
+      "convolutional-neural-networks",
+      "dashboard",
+      "deep-learning",
+      "image",
+      "image-classification",
+      "keras",
+      "model-training",
+      "no-code",
+      "nocode",
+      "streamlit-application",
+      "streamlit-dashboard",
+      "tensorflow",
+      "trainer",
+      "zero-code"
+    ],
+    "application_area": "医学影像",
+    "score": 14.11,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "neural network"
+      ],
+      "medical": [
+        "medical",
+        "clinical",
+        "imaging"
+      ]
+    }
+  }
+]
