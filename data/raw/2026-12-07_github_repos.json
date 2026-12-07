@@ -1,0 +1,389 @@
+[
+  {
+    "full_name": "sunlabuiuc/PyHealth",
+    "name": "PyHealth",
+    "url": "https://github.com/sunlabuiuc/PyHealth",
+    "description": "A deep learning toolkit for healthcare AI: EHR (MIMIC, eICU, OMOP), clinical text, signals and imaging. 30+ models, reproducible pipelines.",
+    "language": "Python",
+    "stars": 1720,
+    "forks": 1028,
+    "open_issues": 178,
+    "updated_at": "2026-12-04T22:42:20Z",
+    "pushed_at": "2026-12-07T00:50:14Z",
+    "topics": [
+      "benchmark",
+      "clinical-data",
+      "clinical-nlp",
+      "clinical-research",
+      "data-mining",
+      "deep-learning",
+      "ehr",
+      "electronic-health-record",
+      "electronic-medical-record",
+      "healthcare",
+      "healthcare-ai",
+      "llm",
+      "machine-learning",
+      "medical-ai",
+      "medical-code",
+      "mimic-iii",
+      "mimic-iv",
+      "preprocessing",
+      "python",
+      "pytorch"
+    ],
+    "application_area": "医学影像",
+    "score": 33.98,
+    "evidence_terms": {
+      "ml": [
+        "deep learning",
+        "llm",
+        "nlp"
+      ],
+      "medical": [
+        "medical",
+        "clinical",
+        "patient",
+        "diagnosis",
+        "imaging",
+        "ehr"
+      ]
+    }
+  },
+  {
+    "full_name": "SimplifyJobs/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+    "language": "Python",
+    "stars": 48570,
+    "forks": 3268,
+    "open_issues": 61,
+    "updated_at": "2026-12-06T22:59:36Z",
+    "pushed_at": "2026-12-07T01:01:53Z",
+    "topics": [
+      "data-science",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "interview-preparation",
+      "jobs",
+      "software-engineering",
+      "university"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 33.62,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence"
+      ],
+      "medical": [
+        "medical",
+        "clinical"
+      ]
+    }
+  },
+  {
+    "full_name": "mk-runner/Awesome-Radiology-Report-Generation",
+    "name": "Awesome-Radiology-Report-Generation",
+    "url": "https://github.com/mk-runner/Awesome-Radiology-Report-Generation",
+    "description": "paper list, dataset, and tools for radiology report generation",
+    "language": "",
+    "stars": 505,
+    "forks": 50,
+    "open_issues": 1,
+    "updated_at": "2026-11-29T09:36:04Z",
+    "pushed_at": "2026-12-07T00:54:58Z",
+    "topics": [
+      "medical-dataset",
+      "medical-vision-language-model",
+      "metrics",
+      "radiology-report-generation"
+    ],
+    "application_area": "医学影像",
+    "score": 29.58,
+    "evidence_terms": {
+      "ml": [
+        "artificial intelligence",
+        "foundation model",
+        "large language model",
+        "llm",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "medicine",
+        "clinical",
+        "radiology",
+        "imaging",
+        "pathology"
+      ]
+    }
+  },
+  {
+    "full_name": "vanshb03/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/vanshb03/Summer2027-Internships",
+    "description": "Collection of Summer, Fall, Spring 2027 tech internships!",
+    "language": "",
+    "stars": 9226,
+    "forks": 313,
+    "open_issues": 3,
+    "updated_at": "2026-12-07T00:41:45Z",
+    "pushed_at": "2026-12-07T01:13:41Z",
+    "topics": [
+      "fall-2025",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "job-search",
+      "job-search-tools",
+      "jobs",
+      "spring-2027",
+      "summer",
+      "summer-2027",
+      "university",
+      "winter-2026",
+      "winternship"
+    ],
+    "application_area": "医学影像",
+    "score": 26.41,
+    "evidence_terms": {
+      "ml": [
+        "machine learning"
+      ],
+      "medical": [
+        "medical"
+      ]
+    }
+  },
+  {
+    "full_name": "liliu-avril/Awesome-Segment-Anything",
+    "name": "Awesome-Segment-Anything",
+    "url": "https://github.com/liliu-avril/Awesome-Segment-Anything",
+    "description": "This repository is for the first comprehensive survey on Meta AI's Segment Anything Model (SAM).",
+    "language": "",
+    "stars": 1231,
+    "forks": 78,
+    "open_issues": 0,
+    "updated_at": "2026-12-06T21:44:49Z",
+    "pushed_at": "2026-12-06T06:44:14Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 24.81,
+    "evidence_terms": {
+      "ml": [
+        "artificial intelligence",
+        "foundation model",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "brycejohnston/awesome-agriculture",
+    "name": "awesome-agriculture",
+    "url": "https://github.com/brycejohnston/awesome-agriculture",
+    "description": "Open source technology for agriculture, farming, and gardening",
+    "language": "",
+    "stars": 1931,
+    "forks": 285,
+    "open_issues": 5,
+    "updated_at": "2026-12-06T13:17:07Z",
+    "pushed_at": "2026-12-06T21:26:01Z",
+    "topics": [
+      "agricultural",
+      "agriculture",
+      "awesome",
+      "awesome-list",
+      "crop",
+      "farm",
+      "farming",
+      "gardening",
+      "grower",
+      "plants",
+      "soil",
+      "weather"
+    ],
+    "application_area": "医学影像",
+    "score": 24.43,
+    "evidence_terms": {
+      "ml": [
+        "machine learning"
+      ],
+      "medical": [
+        "pathology",
+        "disease"
+      ]
+    }
+  },
+  {
+    "full_name": "zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
+    "name": "Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
+    "url": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
+    "description": "Tech internships & CS jobs tracker - 180 open software engineering internships from 4,300 employer job boards, auto-updated every 30 min with visa-sponsorship and H-1B sponsor data.",
+    "language": "Python",
+    "stars": 987,
+    "forks": 29,
+    "open_issues": 3,
+    "updated_at": "2026-12-07T00:55:13Z",
+    "pushed_at": "2026-12-06T20:41:40Z",
+    "topics": [
+      "2027",
+      "career",
+      "computer-science",
+      "faang",
+      "h1b",
+      "hiring",
+      "internship-search",
+      "internships",
+      "job-board",
+      "job-search",
+      "jobs",
+      "new-grad",
+      "software-engineering",
+      "summer-2027",
+      "summer-2027-internships",
+      "swe-internship-2027",
+      "swe-internships",
+      "tech-internships",
+      "tech-jobs",
+      "visa-sponsorship"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 20.99,
+    "evidence_terms": {
+      "ml": [
+        "machine learning"
+      ],
+      "medical": [
+        "medical"
+      ]
+    }
+  },
+  {
+    "full_name": "utkukose/ai-cardiology-tkd-NB-lecture",
+    "name": "ai-cardiology-tkd-NB-lecture",
+    "url": "https://github.com/utkukose/ai-cardiology-tkd-NB-lecture",
+    "description": "Artificial intelligence with Python for cardiologists, Turkish Society of Cardiology: 11 weeks of lecture pages, interactive labs, Jupyter notebooks and PDF notes. | Kardiyologlar için Python ile yapay zekâ, Türk Kardiyoloji Derneği: 11 haftalık ders sayfaları, etkileşimli lablar, Jupyter defterleri ve PDF ders notları.",
+    "language": "Jupyter Notebook",
+    "stars": 5,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-30T01:42:41Z",
+    "pushed_at": "2026-12-06T16:09:12Z",
+    "topics": [
+      "artificial-intelligence",
+      "cardiology",
+      "clinical-decision-support",
+      "deep-learning",
+      "derin-ogrenme",
+      "ecg",
+      "echocardiography",
+      "explainable-ai",
+      "kardiyoloji",
+      "machine-learning",
+      "makine-ogrenmesi",
+      "medical-ai",
+      "medical-education",
+      "prompt-engineering",
+      "python",
+      "saglikta-yapay-zeka",
+      "yapay-zeka"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 8.26
+  },
+  {
+    "full_name": "ANTsX/ANTsTorch",
+    "name": "ANTsTorch",
+    "url": "https://github.com/ANTsX/ANTsTorch",
+    "description": "Processing and deep learning utilities for quantitative medical imaging with PyTorch",
+    "language": "Python",
+    "stars": 7,
+    "forks": 7,
+    "open_issues": 3,
+    "updated_at": "2026-11-09T23:43:00Z",
+    "pushed_at": "2026-12-07T01:17:51Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 7.91
+  },
+  {
+    "full_name": "Sumitkc74/CarePolicyGuard",
+    "name": "CarePolicyGuard",
+    "url": "https://github.com/Sumitkc74/CarePolicyGuard",
+    "description": "Multi-agent AI system that checks patient records against Medicare coverage criteria (NCD/LCD) for prior-authorization review, with deterministic verification and calibrated human deferral.",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-19T23:18:37Z",
+    "pushed_at": "2026-12-06T23:31:44Z",
+    "topics": [
+      "fastapi",
+      "fhir",
+      "healthcare",
+      "llm-evaluation",
+      "medicare",
+      "multi-agent-ai",
+      "prior-authorization",
+      "python",
+      "rag"
+    ],
+    "application_area": "临床文本与大模型",
+    "score": 4.37
+  },
+  {
+    "full_name": "afitzp04/tbi-icu-risk-prediction",
+    "name": "tbi-icu-risk-prediction",
+    "url": "https://github.com/afitzp04/tbi-icu-risk-prediction",
+    "description": "MSc Data Science & AI research project exploring machine learning approaches to predict ICU admission risk in traumatic brain injury (TBI) patients presenting to the emergency department. Using the publicly available MIMIC-IV-ED electronic health record dataset to develop predictive models for early clinical risk stratification.",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-02T14:19:40Z",
+    "pushed_at": "2026-12-06T20:52:49Z",
+    "topics": [],
+    "application_area": "临床预测",
+    "score": 2.74
+  },
+  {
+    "full_name": "Sanchita-Dev007/EHR-XAI-NLP",
+    "name": "EHR-XAI-NLP",
+    "url": "https://github.com/Sanchita-Dev007/EHR-XAI-NLP",
+    "description": "Explainable AI for EHR Information Extraction using NLP",
+    "language": "Jupyter Notebook",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-04-08T07:49:46Z",
+    "pushed_at": "2026-12-06T22:38:26Z",
+    "topics": [],
+    "application_area": "临床预测",
+    "score": 2.6
+  },
+  {
+    "full_name": "Sun-lab/STpath-CRC",
+    "name": "STpath-CRC",
+    "url": "https://github.com/Sun-lab/STpath-CRC",
+    "description": "Deep learning models for pathological images of colorectal cancer",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-09-16T00:47:31Z",
+    "pushed_at": "2026-12-06T12:57:46Z",
+    "topics": [],
+    "application_area": "综合医学机器学习",
+    "score": 1.0
+  }
+]
