@@ -1,0 +1,499 @@
+[
+  {
+    "full_name": "SimplifyJobs/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+    "language": "Python",
+    "stars": 48578,
+    "forks": 3268,
+    "open_issues": 62,
+    "updated_at": "2026-12-08T00:35:56Z",
+    "pushed_at": "2026-12-08T01:02:04Z",
+    "topics": [
+      "data-science",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "interview-preparation",
+      "jobs",
+      "software-engineering",
+      "university"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 31.82,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning"
+      ],
+      "medical": [
+        "medical"
+      ]
+    }
+  },
+  {
+    "full_name": "vanshb03/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/vanshb03/Summer2027-Internships",
+    "description": "Collection of Summer, Fall, Spring 2027 tech internships!",
+    "language": "",
+    "stars": 9230,
+    "forks": 313,
+    "open_issues": 4,
+    "updated_at": "2026-12-07T23:01:09Z",
+    "pushed_at": "2026-12-08T01:11:29Z",
+    "topics": [
+      "fall-2025",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "job-search",
+      "job-search-tools",
+      "jobs",
+      "spring-2027",
+      "summer",
+      "summer-2027",
+      "university",
+      "winter-2026",
+      "winternship"
+    ],
+    "application_area": "医学影像",
+    "score": 27.41,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "artificial intelligence"
+      ],
+      "medical": [
+        "medical"
+      ]
+    }
+  },
+  {
+    "full_name": "Project-MONAI/MONAILabel",
+    "name": "MONAILabel",
+    "url": "https://github.com/Project-MONAI/MONAILabel",
+    "description": "MONAI Label is an intelligent open source image labeling and learning tool.",
+    "language": "Python",
+    "stars": 923,
+    "forks": 282,
+    "open_issues": 166,
+    "updated_at": "2026-12-06T10:23:27Z",
+    "pushed_at": "2026-12-07T23:32:07Z",
+    "topics": [
+      "3d",
+      "3d-slicer-extension",
+      "active-learning",
+      "deep-learning",
+      "machine-learning",
+      "medical-imaging",
+      "monai",
+      "pytorch",
+      "segmentation"
+    ],
+    "application_area": "医学影像",
+    "score": 27.0,
+    "evidence_terms": {
+      "ml": [
+        "deep learning"
+      ],
+      "medical": [
+        "medical",
+        "clinical",
+        "radiology",
+        "imaging",
+        "pathology"
+      ]
+    }
+  },
+  {
+    "full_name": "NVIDIA/skills",
+    "name": "skills",
+    "url": "https://github.com/NVIDIA/skills",
+    "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
+    "language": "Python",
+    "stars": 4383,
+    "forks": 603,
+    "open_issues": 28,
+    "updated_at": "2026-12-07T23:23:00Z",
+    "pushed_at": "2026-12-07T21:54:18Z",
+    "topics": [
+      "agent-skills",
+      "agentic-ai",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "cuda",
+      "developer-tools",
+      "llm",
+      "omniverse",
+      "physical-ai",
+      "rag",
+      "robotics",
+      "simulation"
+    ],
+    "application_area": "病理与组学",
+    "score": 26.34,
+    "evidence_terms": {
+      "ml": [
+        "llm"
+      ],
+      "medical": [
+        "genomics"
+      ]
+    }
+  },
+  {
+    "full_name": "albumentations-team/AlbumentationsX",
+    "name": "AlbumentationsX",
+    "url": "https://github.com/albumentations-team/AlbumentationsX",
+    "description": "Image augmentation for computer vision. AGPL-3.0-only or commercial licensing.",
+    "language": "Python",
+    "stars": 606,
+    "forks": 47,
+    "open_issues": 36,
+    "updated_at": "2026-12-07T15:06:48Z",
+    "pushed_at": "2026-12-07T23:57:24Z",
+    "topics": [
+      "3d",
+      "augmentation",
+      "bounding-box",
+      "computer-vision",
+      "data-augmentation",
+      "deep-learning",
+      "deeplearning",
+      "image-augmentation",
+      "image-classification",
+      "image-processing",
+      "image-segmentations",
+      "instance-segmentation",
+      "keypoint-detection",
+      "machine-learning",
+      "medical-imaging",
+      "object-detection",
+      "python",
+      "pytorch",
+      "segmentation",
+      "tensorflow"
+    ],
+    "application_area": "医学影像",
+    "score": 25.65,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "liliu-avril/Awesome-Segment-Anything",
+    "name": "Awesome-Segment-Anything",
+    "url": "https://github.com/liliu-avril/Awesome-Segment-Anything",
+    "description": "This repository is for the first comprehensive survey on Meta AI's Segment Anything Model (SAM).",
+    "language": "",
+    "stars": 1231,
+    "forks": 78,
+    "open_issues": 0,
+    "updated_at": "2026-12-06T21:44:49Z",
+    "pushed_at": "2026-12-06T06:44:14Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 24.67,
+    "evidence_terms": {
+      "ml": [
+        "artificial intelligence",
+        "foundation model",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "handsome-rich/Awesome-Auto-Research-Tools",
+    "name": "Awesome-Auto-Research-Tools",
+    "url": "https://github.com/handsome-rich/Awesome-Auto-Research-Tools",
+    "description": "A curated collection of automated research tools, covering literature search, paper reading, experiment management, and code generation to help researchers accelerate their workflow.",
+    "language": "Python",
+    "stars": 1323,
+    "forks": 98,
+    "open_issues": 11,
+    "updated_at": "2026-12-07T08:14:17Z",
+    "pushed_at": "2026-12-07T22:57:53Z",
+    "topics": [],
+    "application_area": "临床文本与大模型",
+    "score": 23.28,
+    "evidence_terms": {
+      "ml": [
+        "llm",
+        "nlp"
+      ],
+      "medical": [
+        "medicine"
+      ]
+    }
+  },
+  {
+    "full_name": "imteekay/machine-learning-research",
+    "name": "machine-learning-research",
+    "url": "https://github.com/imteekay/machine-learning-research",
+    "description": "✨ AI/ML Research",
+    "language": "Jupyter Notebook",
+    "stars": 457,
+    "forks": 53,
+    "open_issues": 0,
+    "updated_at": "2026-12-01T20:25:37Z",
+    "pushed_at": "2026-12-06T13:48:22Z",
+    "topics": [
+      "data-science",
+      "deep-learning",
+      "machine-learning",
+      "python",
+      "science"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 22.98,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence",
+        "computer vision"
+      ],
+      "medical": [
+        "clinical",
+        "cancer"
+      ]
+    }
+  },
+  {
+    "full_name": "zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
+    "name": "Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
+    "url": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
+    "description": "Tech internships & CS jobs tracker - 180 open software engineering internships from 4,300 employer job boards, auto-updated every 30 min with visa-sponsorship and H-1B sponsor data.",
+    "language": "Python",
+    "stars": 989,
+    "forks": 29,
+    "open_issues": 3,
+    "updated_at": "2026-12-07T22:23:08Z",
+    "pushed_at": "2026-12-08T01:06:18Z",
+    "topics": [
+      "2027",
+      "career",
+      "computer-science",
+      "faang",
+      "h1b",
+      "hiring",
+      "internship-search",
+      "internships",
+      "job-board",
+      "job-search",
+      "jobs",
+      "new-grad",
+      "software-engineering",
+      "summer-2027",
+      "summer-2027-internships",
+      "swe-internship-2027",
+      "swe-internships",
+      "tech-internships",
+      "tech-jobs",
+      "visa-sponsorship"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 21.0,
+    "evidence_terms": {
+      "ml": [
+        "machine learning"
+      ],
+      "medical": [
+        "medical"
+      ]
+    }
+  },
+  {
+    "full_name": "fregu856/papers",
+    "name": "papers",
+    "url": "https://github.com/fregu856/papers",
+    "description": "I categorize, annotate and write comments for all research papers I read (600+ papers since 2018).",
+    "language": "",
+    "stars": 415,
+    "forks": 55,
+    "open_issues": 0,
+    "updated_at": "2026-11-10T10:14:41Z",
+    "pushed_at": "2026-12-06T15:03:35Z",
+    "topics": [
+      "computer-vision",
+      "deep-learning",
+      "machine-learning",
+      "papers"
+    ],
+    "application_area": "医学影像",
+    "score": 19.44,
+    "evidence_terms": {
+      "ml": [
+        "deep learning",
+        "foundation model"
+      ],
+      "medical": [
+        "medicine",
+        "clinical",
+        "pathology",
+        "survival"
+      ]
+    }
+  },
+  {
+    "full_name": "Beliavsky/Fortran-code-on-GitHub",
+    "name": "Fortran-code-on-GitHub",
+    "url": "https://github.com/Beliavsky/Fortran-code-on-GitHub",
+    "description": "Directory of Fortran codes on GitHub, arranged by topic",
+    "language": "",
+    "stars": 390,
+    "forks": 73,
+    "open_issues": 35,
+    "updated_at": "2026-12-01T20:47:16Z",
+    "pushed_at": "2026-12-07T22:04:51Z",
+    "topics": [
+      "cfd",
+      "earth-science",
+      "electronic-structure",
+      "finite-elements",
+      "fortran",
+      "linear-algebra",
+      "list",
+      "machine-learning",
+      "modern-fortran",
+      "numerical-integration",
+      "numerical-methods",
+      "numerical-optimization",
+      "nwp",
+      "quantum-chemistry",
+      "scientific-computing",
+      "statistics"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 19.12,
+    "evidence_terms": {
+      "ml": [
+        "machine learning"
+      ],
+      "medical": [
+        "medicine"
+      ]
+    }
+  },
+  {
+    "full_name": "utkukose/ai-cardiology-tkd-NB-lecture",
+    "name": "ai-cardiology-tkd-NB-lecture",
+    "url": "https://github.com/utkukose/ai-cardiology-tkd-NB-lecture",
+    "description": "Artificial intelligence with Python for cardiologists, Turkish Society of Cardiology: 11 weeks of lecture pages, interactive labs, Jupyter notebooks and PDF notes. | Kardiyologlar için Python ile yapay zekâ, Türk Kardiyoloji Derneği: 11 haftalık ders sayfaları, etkileşimli lablar, Jupyter defterleri ve PDF ders notları.",
+    "language": "Jupyter Notebook",
+    "stars": 5,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-30T01:42:41Z",
+    "pushed_at": "2026-12-06T16:09:12Z",
+    "topics": [
+      "artificial-intelligence",
+      "cardiology",
+      "clinical-decision-support",
+      "deep-learning",
+      "derin-ogrenme",
+      "ecg",
+      "echocardiography",
+      "explainable-ai",
+      "kardiyoloji",
+      "machine-learning",
+      "makine-ogrenmesi",
+      "medical-ai",
+      "medical-education",
+      "prompt-engineering",
+      "python",
+      "saglikta-yapay-zeka",
+      "yapay-zeka"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 8.11
+  },
+  {
+    "full_name": "ANTsX/ANTsTorch",
+    "name": "ANTsTorch",
+    "url": "https://github.com/ANTsX/ANTsTorch",
+    "description": "Processing and deep learning utilities for quantitative medical imaging with PyTorch",
+    "language": "Python",
+    "stars": 7,
+    "forks": 7,
+    "open_issues": 3,
+    "updated_at": "2026-11-09T23:43:00Z",
+    "pushed_at": "2026-12-07T23:21:28Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 7.77
+  },
+  {
+    "full_name": "Sumitkc74/CarePolicyGuard",
+    "name": "CarePolicyGuard",
+    "url": "https://github.com/Sumitkc74/CarePolicyGuard",
+    "description": "Multi-agent AI system that checks patient records against Medicare coverage criteria (NCD/LCD) for prior-authorization review, with deterministic verification and calibrated human deferral.",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-19T23:18:37Z",
+    "pushed_at": "2026-12-08T00:14:37Z",
+    "topics": [
+      "fastapi",
+      "fhir",
+      "healthcare",
+      "llm-evaluation",
+      "medicare",
+      "multi-agent-ai",
+      "prior-authorization",
+      "python",
+      "rag"
+    ],
+    "application_area": "临床文本与大模型",
+    "score": 4.23
+  },
+  {
+    "full_name": "afitzp04/tbi-icu-risk-prediction",
+    "name": "tbi-icu-risk-prediction",
+    "url": "https://github.com/afitzp04/tbi-icu-risk-prediction",
+    "description": "MSc Data Science & AI research project exploring machine learning approaches to predict ICU admission risk in traumatic brain injury (TBI) patients presenting to the emergency department. Using the publicly available MIMIC-IV-ED electronic health record dataset to develop predictive models for early clinical risk stratification.",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-02T14:19:40Z",
+    "pushed_at": "2026-12-08T00:13:44Z",
+    "topics": [],
+    "application_area": "临床预测",
+    "score": 2.6
+  },
+  {
+    "full_name": "Sun-lab/STpath-CRC",
+    "name": "STpath-CRC",
+    "url": "https://github.com/Sun-lab/STpath-CRC",
+    "description": "Deep learning models for pathological images of colorectal cancer",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-09-16T00:47:31Z",
+    "pushed_at": "2026-12-06T12:57:46Z",
+    "topics": [],
+    "application_area": "综合医学机器学习",
+    "score": 1.0
+  }
+]
