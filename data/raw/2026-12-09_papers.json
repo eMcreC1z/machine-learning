@@ -1,0 +1,769 @@
+[
+  {
+    "title": "Performance of three convolutional neural networks for periapical lesion detection on intraoral radiographs of a 3D-printed mandible under different cross-validation strategies.",
+    "journal": "Oral radiology",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Kalantzis N",
+      "Papaemmanouil G",
+      "Mikrogeorgis G"
+    ],
+    "pmid": "43152924",
+    "doi": "10.1007/s11282-026-00989-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152924/",
+    "source": "PubMed",
+    "application_area": "医学影像",
+    "priority_journal": true,
+    "cas_q1_note": "高影响/Q1候选，需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 7.4
+  },
+  {
+    "title": "The next frontier of AI in radiology: current developments in large language models.",
+    "journal": "Japanese journal of radiology",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Nakaura T",
+      "Ito R",
+      "Ueda D",
+      "Hashimoto M",
+      "Kikuchi T",
+      "Kiyama M"
+    ],
+    "pmid": "43153169",
+    "doi": "10.1007/s11604-026-02118-y",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153169/",
+    "source": "PubMed",
+    "application_area": "医学影像",
+    "priority_journal": true,
+    "cas_q1_note": "高影响/Q1候选，需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 6.7
+  },
+  {
+    "title": "Radiogenomics for precision radiotherapy: current resources, classification frameworks, and infrastructure gaps.",
+    "journal": "Japanese journal of radiology",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Gou R",
+      "Chen Z",
+      "Onishi H"
+    ],
+    "pmid": "43153167",
+    "doi": "10.1007/s11604-026-02125-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153167/",
+    "source": "PubMed",
+    "application_area": "医学影像",
+    "priority_journal": true,
+    "cas_q1_note": "高影响/Q1候选，需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 6.7
+  },
+  {
+    "title": "The Shifting Standard of Care in the Age of Artificial Intelligence: Implications for Liability, Governance, and the Future of Radiology Practice.",
+    "journal": "Journal of the American College of Radiology : JACR",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Wald C",
+      "Popper C",
+      "Sorin V",
+      "Collins JD",
+      "Heist RC"
+    ],
+    "pmid": "43152828",
+    "doi": "10.1016/j.jacr.2026.11.007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152828/",
+    "source": "PubMed",
+    "application_area": "医学影像",
+    "priority_journal": true,
+    "cas_q1_note": "高影响/Q1候选，需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 6.7
+  },
+  {
+    "title": "Single-cell and spatial transcriptomics identify a PRG4(+) fibroblast subpopulation associated with predicted MIF pathway communication and prognosis in prostate cancer.",
+    "journal": "Translational andrology and urology",
+    "date": "2026 Nov 30",
+    "authors": [
+      "Zhang R",
+      "Wei C",
+      "Huang T",
+      "Xu Z"
+    ],
+    "pmid": "43151137",
+    "doi": "10.21037/tau-2026-0822",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151137/",
+    "source": "PubMed",
+    "application_area": "临床预测",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 3.8
+  },
+  {
+    "title": "Gut microbiome dysbiosis and multi-omics approaches to gastrointestinal malignancy risk in Celiac disease: emerging applications of artificial intelligence.",
+    "journal": "Personalized medicine",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Shibi Anilkumar A",
+      "Ajay N",
+      "Veerabathiran R"
+    ],
+    "pmid": "43153285",
+    "doi": "10.1080/17410541.2026.2775314",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153285/",
+    "source": "PubMed",
+    "application_area": "临床预测",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 2.4
+  },
+  {
+    "title": "Depression Detection Using Deep Learning-Based Multimodal Fusion: Systematic Review and Meta-Analysis.",
+    "journal": "Journal of medical Internet research",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Wang F",
+      "Yang X",
+      "Hu H",
+      "Feng Z",
+      "Yu N",
+      "Wu D"
+    ],
+    "pmid": "43153201",
+    "doi": "10.2196/105439",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153201/",
+    "source": "PubMed",
+    "application_area": "医学影像",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.7
+  },
+  {
+    "title": "Sepsis Prediction and Prognosis Using Common Machine Learning Feature Engineering Practices Driven by Public Intensive Care Unit Databases: Scoping Review.",
+    "journal": "JMIR medical informatics",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Xu Y",
+      "Chen L",
+      "Liang B",
+      "Li G",
+      "Cai Y"
+    ],
+    "pmid": "43153196",
+    "doi": "10.2196/110368",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153196/",
+    "source": "PubMed",
+    "application_area": "临床预测",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.7
+  },
+  {
+    "title": "The evolving role of interventional radiology in upper-limb arteriovenous malformations: a narrative review.",
+    "journal": "La Radiologia medica",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Triggiani S",
+      "Lanza C",
+      "Catona R",
+      "Mariniello B",
+      "Greppi C",
+      "Franzone ML"
+    ],
+    "pmid": "43153166",
+    "doi": "10.1007/s11547-026-02328-4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153166/",
+    "source": "PubMed",
+    "application_area": "医学影像",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.7
+  },
+  {
+    "title": "Development and validation of a prognosis prediction model for gastric cancer based on pathological and serological characteristics.",
+    "journal": "Cancer causes & control : CCC",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Zhang Y",
+      "Chen Y",
+      "Liu Z",
+      "Xu X",
+      "Wang Y",
+      "Wang M"
+    ],
+    "pmid": "43153045",
+    "doi": "10.1007/s10552-026-02289-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153045/",
+    "source": "PubMed",
+    "application_area": "临床预测",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.7
+  },
+  {
+    "title": "Physician-guided development, validation, and deployment of AI-generated target volumes in anal and rectal cancer.",
+    "journal": "JNCI cancer spectrum",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Arturi FJ",
+      "Elguindi S",
+      "Blum S",
+      "McCann PP",
+      "Liu EK",
+      "Ravella R"
+    ],
+    "pmid": "43152669",
+    "doi": "10.1093/jncics/pkag137",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152669/",
+    "source": "PubMed",
+    "application_area": "药物与转化",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.7
+  },
+  {
+    "title": "Machine-learning-based risk stratification for prevalent kidney stones in hyperuricemic health check up participants: a retrospective single-center study.",
+    "journal": "Translational andrology and urology",
+    "date": "2026 Nov 30",
+    "authors": [
+      "Zhong Y",
+      "Zhou Z",
+      "Li S",
+      "Li H",
+      "Lai J",
+      "Su H"
+    ],
+    "pmid": "43151216",
+    "doi": "10.21037/tau-2026-0683",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151216/",
+    "source": "PubMed",
+    "application_area": "临床预测",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.7
+  },
+  {
+    "title": "Machine learning-assisted integration of liquid biopsy biomarkers for early detection of pancreatic cancer: opportunities and challenges",
+    "journal": "Frontiers in Oncology",
+    "date": "2026-12-09",
+    "authors": [],
+    "pmid": null,
+    "doi": "10.3389/fonc.2026.2018559",
+    "url": "https://doi.org/10.3389/fonc.2026.2018559",
+    "source": "Crossref",
+    "application_area": "医学影像",
+    "priority_journal": false,
+    "citation_count": 0,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.2
+  },
+  {
+    "title": "Artificial intelligence for reconstructing gene regulatory networks in endometrial cancer and fertility-preserving treatment",
+    "journal": "Frontiers in Genetics",
+    "date": "2026-12-09",
+    "authors": [],
+    "pmid": null,
+    "doi": "10.3389/fgene.2026.2045684",
+    "url": "https://doi.org/10.3389/fgene.2026.2045684",
+    "source": "Crossref",
+    "application_area": "药物与转化",
+    "priority_journal": false,
+    "citation_count": 0,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.2
+  },
+  {
+    "title": "Patient-Directed, AI-Enabled Mobile Health Apps for Diabetes Management in Adults: Protocol for a Scoping Review.",
+    "journal": "JMIR research protocols",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Esteves C",
+      "Barth CM",
+      "do Vale S",
+      "Almeida R",
+      "Jacinto T"
+    ],
+    "pmid": "43153639",
+    "doi": "10.2196/93511",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153639/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "The Participatory Development of CARA (Consultation Analysis and Response Assistant), an Evidence-Based Assistive AI Prototype for Remote Chronic Care: Qualitative Co-Design Study.",
+    "journal": "JMIR human factors",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Dhunnoo P",
+      "McGuigan K",
+      "Meskó B",
+      "O'Rourke V",
+      "McCann M"
+    ],
+    "pmid": "43153607",
+    "doi": "10.2196/100738",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153607/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Privilege the Algorithm: Why Health Systems Cannot Wait for Licensure.",
+    "journal": "Frontiers of health services management",
+    "date": "2026 Dec 1",
+    "authors": [
+      "Boone CP"
+    ],
+    "pmid": "43153605",
+    "doi": "10.1097/HAP.0000000000000261",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153605/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "AI Is Live. Now, Who Is Watching the Machine?",
+    "journal": "Frontiers of health services management",
+    "date": "2026 Dec 1",
+    "authors": [
+      "Greenhill RG"
+    ],
+    "pmid": "43153604",
+    "doi": "10.1097/HAP.0000000000000258",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153604/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Beyond the Pilot: Governing AI as a Transformative Enterprise Capability.",
+    "journal": "Frontiers of health services management",
+    "date": "2026 Dec 1",
+    "authors": [
+      "Stump LS"
+    ],
+    "pmid": "43153603",
+    "doi": "10.1097/HAP.0000000000000257",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153603/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Beyond Bias: The Ethical Fault Lines AI Is Opening in Healthcare.",
+    "journal": "Frontiers of health services management",
+    "date": "2026 Dec 1",
+    "authors": [
+      "Lesandrini J"
+    ],
+    "pmid": "43153602",
+    "doi": "10.1097/HAP.0000000000000259",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153602/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Evaluation of manual and artificial intelligence-based p16/Ki-67 dual-stain testing for triage of HPV-positive women compared with cytology: A prospective cohort study.",
+    "journal": "PLoS medicine",
+    "date": "2026 Dec",
+    "authors": [
+      "Gustafson LW",
+      "Tranberg M",
+      "Clarke M",
+      "Nørgaard P",
+      "Brøndum R",
+      "Binderup KO"
+    ],
+    "pmid": "43153479",
+    "doi": "10.1371/journal.pmed.1005309",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153479/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Ten quick tips for mitigating dual-use risks when using artificial intelligence with biological sequences.",
+    "journal": "PLoS computational biology",
+    "date": "2026 Dec",
+    "authors": [
+      "Anžel A",
+      "Hassan HA",
+      "Blasse A",
+      "Zuther E",
+      "Hunger I",
+      "Sprang M"
+    ],
+    "pmid": "43153444",
+    "doi": "10.1371/journal.pcbi.1015001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153444/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Five barriers undermining equitable adoption of AI powered gerontechnologies.",
+    "journal": "Age and ageing",
+    "date": "2026 Nov 30",
+    "authors": [
+      "Lee EWJ",
+      "Tan KCK",
+      "Cho J",
+      "Huang CYH"
+    ],
+    "pmid": "43153378",
+    "doi": "10.1093/ageing/afag359",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153378/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Artificial Intelligence-enabled Digital Technologies for Hypertension Control: from Prediction to Action.",
+    "journal": "Current hypertension reports",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Hao Y",
+      "Li Y",
+      "Lu Y"
+    ],
+    "pmid": "43153041",
+    "doi": "10.1007/s11906-026-01405-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153041/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Construction and Preliminary Application of an AI-Based Patient Precision Tracking System: Retrospective Observational Study.",
+    "journal": "JMIR medical informatics",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Pan S",
+      "Pan Y",
+      "Xiang P",
+      "Yu X",
+      "Wang G",
+      "Ma Y"
+    ],
+    "pmid": "43152976",
+    "doi": "10.2196/100328",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152976/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "[Proteomic subtyping of colorectal cancer : Functional chromosomal instability (CIN) heterogeneity in 1000 untreated tumor samples].",
+    "journal": "Pathologie (Heidelberg, Germany)",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Bohnenberger H",
+      "Qoku A",
+      "Ullrich N",
+      "Miranda F",
+      "Rosenthal T",
+      "Keil A"
+    ],
+    "pmid": "43152970",
+    "doi": "10.1007/s00292-026-01625-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152970/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "The Role of Gut Microbiota in Therapeutics and Diagnostics of Autism Spectrum Disorder: A Systematic Review and Meta-analysis.",
+    "journal": "Letters in applied microbiology",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Chambiyal A",
+      "Rachamalla M",
+      "da Silva Junior FC",
+      "Dwivedi S"
+    ],
+    "pmid": "43152767",
+    "doi": "10.1093/lambio/ovag112",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152767/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Identification of Hypervirulent Klebsiella pneumoniae: Strengths, limitations, and interpretation of current phenotypic, molecular, functional, and genomic approaches.",
+    "journal": "Virulence",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Gao Y",
+      "Zhu HZ",
+      "Xu C",
+      "Wen JX",
+      "Wang JR",
+      "Hu ZD"
+    ],
+    "pmid": "43152609",
+    "doi": "10.1080/21505594.2026.2775731",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152609/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Combining Machine Learning Models and Multi-Neuroimaging Techniques to Predict Outcomes of Mild Traumatic Brain Injury With Postconcussion Syndrome: A Scoping Review.",
+    "journal": "The Journal of head trauma rehabilitation",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Li D",
+      "Yeung YK",
+      "Zhang H",
+      "Yuen RPT",
+      "Lui JNF",
+      "Chan MKL"
+    ],
+    "pmid": "43152532",
+    "doi": "10.1097/HTR.0000000000001248",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152532/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Sensing Technologies and Predictive Models for Defecation Perception: A Scoping Review.",
+    "journal": "Tissue engineering. Part B, Reviews",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Wang M",
+      "Zhang Y",
+      "Yu H"
+    ],
+    "pmid": "43152451",
+    "doi": "10.1177/19373368261513450",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152451/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Perceived Utility of interRAI Data in Community and Aged Residential Care Settings.",
+    "journal": "Australasian journal on ageing",
+    "date": "2026 Dec",
+    "authors": [
+      "Kerse NM",
+      "Wilkie J",
+      "Shawudun A",
+      "Taylor LM",
+      "Bloomfield K",
+      "Hikaka J"
+    ],
+    "pmid": "43152421",
+    "doi": "10.1111/ajag.70264",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152421/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Advances in Smart Conductive Hydrogels for Flexible Bioelectronics.",
+    "journal": "Small methods",
+    "date": "2026 Dec 8",
+    "authors": [
+      "Wang W",
+      "Ban Q",
+      "Gu Z",
+      "Xu H"
+    ],
+    "pmid": "43152409",
+    "doi": "10.1002/smtd.71262",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152409/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Mortality Prediction in Esophageal Variceal Bleeding: A Retrospective Multi-Center Analysis.",
+    "journal": "Journal of acute medicine",
+    "date": "2026 Dec 1",
+    "authors": [
+      "Chen IW",
+      "Chuang PC",
+      "Syue YJ"
+    ],
+    "pmid": "43152024",
+    "doi": "10.6705/j.jacme.202612_16(4).0002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152024/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Artificial Intelligence Applications in Oncology Nursing Practice: A Systematic Review.",
+    "journal": "Health science reports",
+    "date": "2026 Dec",
+    "authors": [
+      "Qtait M",
+      "Amro N",
+      "AlAli MF",
+      "Jaradat Y"
+    ],
+    "pmid": "43151462",
+    "doi": "10.1002/hsr2.73639",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151462/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Artificial Intelligence for Predicting and Mitigating Adolescent Risky Behaviors: A Scoping Review.",
+    "journal": "Depression and anxiety",
+    "date": "2026",
+    "authors": [
+      "Sadeghsalehi H",
+      "Joulaei H"
+    ],
+    "pmid": "43151451",
+    "doi": "10.1155/da/9519299",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151451/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Evaluation of Explainable Deep Learning Models for Clinical Image-Based Screening of Hallux Valgus.",
+    "journal": "Indian journal of orthopaedics",
+    "date": "2026 Dec",
+    "authors": [
+      "Sharma S",
+      "Kumar A",
+      "Sekhri A",
+      "Patel S",
+      "Kumar V",
+      "Dhillon M"
+    ],
+    "pmid": "43151446",
+    "doi": "10.1007/s43465-026-01850-x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151446/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Artificial Intelligence in the Peer Review of Orthopaedic Manuscripts: Current Applications, Limitations, and Policy Considerations.",
+    "journal": "Indian journal of orthopaedics",
+    "date": "2026 Dec",
+    "authors": [
+      "Jain V",
+      "Roy M",
+      "Regmi A",
+      "Poduval M",
+      "Kambhampati SBS",
+      "Jain VK"
+    ],
+    "pmid": "43151445",
+    "doi": "10.1007/s43465-026-01834-x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151445/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Artificial Intelligence in Orthopedics: Essential Knowledge, Applications, and Responsible Integration for Residents and Surgeons.",
+    "journal": "Indian journal of orthopaedics",
+    "date": "2026 Dec",
+    "authors": [
+      "Regmi A",
+      "Jain V",
+      "Plate JF",
+      "Tafti AP",
+      "Baral S",
+      "Jain VK"
+    ],
+    "pmid": "43151413",
+    "doi": "10.1007/s43465-026-01874-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151413/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "Factors Associated With Intention to Use Artificial Intelligence-Supported Diagnostic Systems Among Otolaryngology Physicians in Türkiye: A Cross-Sectional Survey.",
+    "journal": "Laryngoscope investigative otolaryngology",
+    "date": "2026 Dec",
+    "authors": [
+      "Cebeci D",
+      "İlhan E",
+      "Develioğlu ÖN"
+    ],
+    "pmid": "43151406",
+    "doi": "10.1002/lio2.70657",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151406/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  },
+  {
+    "title": "3D-Printed Patient-Specific Cutting Guides for Multiplanar Long Bone Deformity Correction: Insights from a Narrative Review and Two Case Examples.",
+    "journal": "Indian journal of orthopaedics",
+    "date": "2026 Dec",
+    "authors": [
+      "Vaishya R",
+      "Tanwar YS",
+      "Pienaar G",
+      "Vaish A"
+    ],
+    "pmid": "43151399",
+    "doi": "10.1007/s43465-026-01855-6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151399/",
+    "source": "PubMed",
+    "application_area": "综合医学机器学习",
+    "priority_journal": false,
+    "cas_q1_note": "需按最新版中科院分区、JCR和期刊目录复核",
+    "score": 1.0
+  }
+]

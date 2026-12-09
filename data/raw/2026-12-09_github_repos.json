@@ -1,0 +1,406 @@
+[
+  {
+    "full_name": "sunlabuiuc/PyHealth",
+    "name": "PyHealth",
+    "url": "https://github.com/sunlabuiuc/PyHealth",
+    "description": "A deep learning toolkit for healthcare AI: EHR (MIMIC, eICU, OMOP), clinical text, signals and imaging. 30+ models, reproducible pipelines.",
+    "language": "Python",
+    "stars": 1723,
+    "forks": 1031,
+    "open_issues": 181,
+    "updated_at": "2026-12-08T15:53:00Z",
+    "pushed_at": "2026-12-09T02:14:22Z",
+    "topics": [
+      "benchmark",
+      "clinical-data",
+      "clinical-nlp",
+      "clinical-research",
+      "data-mining",
+      "deep-learning",
+      "ehr",
+      "electronic-health-record",
+      "electronic-medical-record",
+      "healthcare",
+      "healthcare-ai",
+      "llm",
+      "machine-learning",
+      "medical-ai",
+      "medical-code",
+      "mimic-iii",
+      "mimic-iv",
+      "preprocessing",
+      "python",
+      "pytorch"
+    ],
+    "application_area": "医学影像",
+    "score": 34.27,
+    "evidence_terms": {
+      "ml": [
+        "deep learning",
+        "llm",
+        "nlp"
+      ],
+      "medical": [
+        "medical",
+        "clinical",
+        "patient",
+        "diagnosis",
+        "imaging",
+        "ehr"
+      ]
+    }
+  },
+  {
+    "full_name": "SimplifyJobs/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+    "language": "Python",
+    "stars": 48581,
+    "forks": 3268,
+    "open_issues": 63,
+    "updated_at": "2026-12-09T05:30:26Z",
+    "pushed_at": "2026-12-09T06:02:01Z",
+    "topics": [
+      "data-science",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "interview-preparation",
+      "jobs",
+      "software-engineering",
+      "university"
+    ],
+    "application_area": "医学影像",
+    "score": 31.82,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning"
+      ],
+      "medical": [
+        "medical"
+      ]
+    }
+  },
+  {
+    "full_name": "mlmed/torchxrayvision",
+    "name": "torchxrayvision",
+    "url": "https://github.com/mlmed/torchxrayvision",
+    "description": "TorchXRayVision: A library of chest X-ray datasets and models. Classifiers, segmentation, and autoencoders.",
+    "language": "Jupyter Notebook",
+    "stars": 1222,
+    "forks": 265,
+    "open_issues": 35,
+    "updated_at": "2026-12-08T07:43:19Z",
+    "pushed_at": "2026-12-09T05:08:41Z",
+    "topics": [
+      "chest-radiographs",
+      "chest-xray",
+      "chest-xray-images",
+      "cxr",
+      "cxr-images",
+      "dataset",
+      "deep-learning",
+      "foundation-models",
+      "image-classification",
+      "machine-learning",
+      "medical",
+      "medical-ai",
+      "medical-application",
+      "medical-image-analysis",
+      "medical-image-processing",
+      "medical-imaging",
+      "pytorch",
+      "torchxrayvision",
+      "transfer-learning"
+    ],
+    "application_area": "医学影像",
+    "score": 28.39,
+    "evidence_terms": {
+      "ml": [
+        "deep learning"
+      ],
+      "medical": [
+        "medical",
+        "medicine",
+        "clinical",
+        "patient",
+        "imaging",
+        "pathology"
+      ]
+    }
+  },
+  {
+    "full_name": "AI-in-Health/MedLLMsPracticalGuide",
+    "name": "MedLLMsPracticalGuide",
+    "url": "https://github.com/AI-in-Health/MedLLMsPracticalGuide",
+    "description": "[Nature Reviews Bioengineering🔥] Application of Large Language Models in Medicine. A curated list of practical guide resources of Medical LLMs (Medical LLMs Tree, Tables, and Papers)",
+    "language": "",
+    "stars": 2051,
+    "forks": 187,
+    "open_issues": 0,
+    "updated_at": "2026-12-09T05:54:15Z",
+    "pushed_at": "2026-12-09T05:10:49Z",
+    "topics": [
+      "ai-in-medicine",
+      "clinical-ai",
+      "large-language-models",
+      "medical-large-language-models",
+      "survey"
+    ],
+    "application_area": "临床预测",
+    "score": 27.06,
+    "evidence_terms": {
+      "ml": [
+        "foundation model",
+        "large language model",
+        "llm"
+      ],
+      "medical": [
+        "medical",
+        "medicine",
+        "clinical"
+      ]
+    }
+  },
+  {
+    "full_name": "kaapana/kaapana",
+    "name": "kaapana",
+    "url": "https://github.com/kaapana/kaapana",
+    "description": "Kaapana is an open source toolkit for state of the art platform provisioning in the field of medical data analysis. The applications comprise AI-based workflows and federated learning scenarios with a focus on radiological and radiotherapeutic imaging. The name Kaapana comes from the Hawaiian word kaʻāpana, meaning \"distributor\" or \"part\".",
+    "language": "Python",
+    "stars": 282,
+    "forks": 69,
+    "open_issues": 1,
+    "updated_at": "2026-12-08T14:28:55Z",
+    "pushed_at": "2026-12-08T16:31:23Z",
+    "topics": [
+      "ai",
+      "cloud-computing",
+      "imaging",
+      "kubernetes",
+      "medical-image-processing",
+      "medical-imaging",
+      "platform"
+    ],
+    "application_area": "医学影像",
+    "score": 24.57,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "radiomics"
+      ],
+      "medical": [
+        "medical",
+        "clinical",
+        "imaging",
+        "cancer"
+      ]
+    }
+  },
+  {
+    "full_name": "liliu-avril/Awesome-Segment-Anything",
+    "name": "Awesome-Segment-Anything",
+    "url": "https://github.com/liliu-avril/Awesome-Segment-Anything",
+    "description": "This repository is for the first comprehensive survey on Meta AI's Segment Anything Model (SAM).",
+    "language": "",
+    "stars": 1231,
+    "forks": 78,
+    "open_issues": 0,
+    "updated_at": "2026-12-06T21:44:49Z",
+    "pushed_at": "2026-12-06T06:44:14Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 24.52,
+    "evidence_terms": {
+      "ml": [
+        "artificial intelligence",
+        "foundation model",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "imteekay/machine-learning-research",
+    "name": "machine-learning-research",
+    "url": "https://github.com/imteekay/machine-learning-research",
+    "description": "✨ AI/ML Research",
+    "language": "Jupyter Notebook",
+    "stars": 457,
+    "forks": 53,
+    "open_issues": 0,
+    "updated_at": "2026-12-01T20:25:37Z",
+    "pushed_at": "2026-12-06T13:48:22Z",
+    "topics": [
+      "data-science",
+      "deep-learning",
+      "machine-learning",
+      "python",
+      "science"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 22.84,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence",
+        "computer vision"
+      ],
+      "medical": [
+        "clinical",
+        "cancer"
+      ]
+    }
+  },
+  {
+    "full_name": "david-xinyuwei/david-share",
+    "name": "david-share",
+    "url": "https://github.com/david-xinyuwei/david-share",
+    "description": "AI Agents & Deep Learning: code, benchmarks and explainers. Building and operating agents on Microsoft Foundry and Azure; fine-tuning, inference optimization, precision and GPU benchmarks on NVIDIA and AMD; multimodal models.",
+    "language": "Jupyter Notebook",
+    "stars": 450,
+    "forks": 93,
+    "open_issues": 1,
+    "updated_at": "2026-12-08T01:54:36Z",
+    "pushed_at": "2026-12-09T05:47:18Z",
+    "topics": [
+      "ai-agents",
+      "azure",
+      "deep-learning",
+      "fine-tuning",
+      "gpu",
+      "inference-optimization",
+      "llm",
+      "microsoft-foundry",
+      "multimodal",
+      "quantization"
+    ],
+    "application_area": "医学影像",
+    "score": 22.83,
+    "evidence_terms": {
+      "ml": [
+        "deep learning",
+        "llm"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "ImagingDataCommons/highdicom",
+    "name": "highdicom",
+    "url": "https://github.com/ImagingDataCommons/highdicom",
+    "description": "High-level DICOM abstractions for the Python programming language",
+    "language": "Python",
+    "stars": 246,
+    "forks": 68,
+    "open_issues": 31,
+    "updated_at": "2026-11-25T14:44:02Z",
+    "pushed_at": "2026-12-09T01:50:44Z",
+    "topics": [
+      "dicom",
+      "numpy",
+      "pydicom",
+      "python3",
+      "typehints"
+    ],
+    "application_area": "医学影像",
+    "score": 22.47,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "radiomics",
+        "computer vision"
+      ],
+      "medical": [
+        "clinical",
+        "radiology",
+        "imaging",
+        "pathology",
+        "cancer"
+      ]
+    }
+  },
+  {
+    "full_name": "fregu856/papers",
+    "name": "papers",
+    "url": "https://github.com/fregu856/papers",
+    "description": "I categorize, annotate and write comments for all research papers I read (600+ papers since 2018).",
+    "language": "",
+    "stars": 415,
+    "forks": 55,
+    "open_issues": 0,
+    "updated_at": "2026-11-10T10:14:41Z",
+    "pushed_at": "2026-12-06T15:03:35Z",
+    "topics": [
+      "computer-vision",
+      "deep-learning",
+      "machine-learning",
+      "papers"
+    ],
+    "application_area": "医学影像",
+    "score": 19.3,
+    "evidence_terms": {
+      "ml": [
+        "deep learning",
+        "foundation model"
+      ],
+      "medical": [
+        "medicine",
+        "clinical",
+        "pathology",
+        "survival"
+      ]
+    }
+  },
+  {
+    "full_name": "ANTsX/ANTsTorch",
+    "name": "ANTsTorch",
+    "url": "https://github.com/ANTsX/ANTsTorch",
+    "description": "Processing and deep learning utilities for quantitative medical imaging with PyTorch",
+    "language": "Python",
+    "stars": 7,
+    "forks": 7,
+    "open_issues": 3,
+    "updated_at": "2026-11-09T23:43:00Z",
+    "pushed_at": "2026-12-09T03:09:38Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 7.62
+  },
+  {
+    "full_name": "Sumitkc74/CarePolicyGuard",
+    "name": "CarePolicyGuard",
+    "url": "https://github.com/Sumitkc74/CarePolicyGuard",
+    "description": "Multi-agent AI system that checks patient records against Medicare coverage criteria (NCD/LCD) for prior-authorization review, with deterministic verification and calibrated human deferral.",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-19T23:18:37Z",
+    "pushed_at": "2026-12-09T02:00:13Z",
+    "topics": [
+      "fastapi",
+      "fhir",
+      "healthcare",
+      "llm-evaluation",
+      "medicare",
+      "multi-agent-ai",
+      "prior-authorization",
+      "python",
+      "rag"
+    ],
+    "application_area": "临床文本与大模型",
+    "score": 4.09
+  }
+]
