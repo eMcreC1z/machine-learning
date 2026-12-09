@@ -85,6 +85,90 @@
     }
   },
   {
+    "full_name": "volcano-sh/volcano",
+    "name": "volcano",
+    "url": "https://github.com/volcano-sh/volcano",
+    "description": "A Cloud Native Batch System (Project under CNCF)",
+    "language": "Go",
+    "stars": 6141,
+    "forks": 1689,
+    "open_issues": 1020,
+    "updated_at": "2026-12-09T05:34:23Z",
+    "pushed_at": "2026-12-09T06:27:34Z",
+    "topics": [
+      "ai",
+      "batch-systems",
+      "bigdata",
+      "gene",
+      "golang",
+      "hpc",
+      "kubernetes",
+      "machine-learning",
+      "serving",
+      "training"
+    ],
+    "application_area": "病理与组学",
+    "score": 30.6,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence",
+        "llm"
+      ],
+      "medical": [
+        "medical",
+        "genomics"
+      ]
+    }
+  },
+  {
+    "full_name": "mims-harvard/ToolUniverse",
+    "name": "ToolUniverse",
+    "url": "https://github.com/mims-harvard/ToolUniverse",
+    "description": "Democratizing AI scientists with ToolUniverse",
+    "language": "Python",
+    "stars": 1851,
+    "forks": 287,
+    "open_issues": 8,
+    "updated_at": "2026-12-09T04:22:28Z",
+    "pushed_at": "2026-12-09T05:38:59Z",
+    "topics": [
+      "agents",
+      "ai-agents",
+      "ai-communication",
+      "ai-for-science",
+      "ai-scientists",
+      "automated-science",
+      "autonomous-agents",
+      "co-pilot",
+      "co-scientist",
+      "llms",
+      "lrm",
+      "mcp-servers",
+      "reasoning-agent",
+      "reasoning-language-models",
+      "scientific-skill",
+      "tool-use"
+    ],
+    "application_area": "病理与组学",
+    "score": 28.56,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "large language model"
+      ],
+      "medical": [
+        "medical",
+        "clinical",
+        "diagnosis",
+        "omics",
+        "disease",
+        "cancer"
+      ]
+    }
+  },
+  {
     "full_name": "mlmed/torchxrayvision",
     "name": "torchxrayvision",
     "url": "https://github.com/mlmed/torchxrayvision",
@@ -133,6 +217,46 @@
     }
   },
   {
+    "full_name": "vanshb03/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/vanshb03/Summer2027-Internships",
+    "description": "Collection of Summer, Fall, Spring 2027 tech internships!",
+    "language": "",
+    "stars": 9232,
+    "forks": 312,
+    "open_issues": 3,
+    "updated_at": "2026-12-09T04:20:19Z",
+    "pushed_at": "2026-12-09T04:10:47Z",
+    "topics": [
+      "fall-2025",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "job-search",
+      "job-search-tools",
+      "jobs",
+      "spring-2027",
+      "summer",
+      "summer-2027",
+      "university",
+      "winter-2026",
+      "winternship"
+    ],
+    "application_area": "医学影像",
+    "score": 28.2,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "artificial intelligence"
+      ],
+      "medical": [
+        "medical",
+        "patient"
+      ]
+    }
+  },
+  {
     "full_name": "AI-in-Health/MedLLMsPracticalGuide",
     "name": "MedLLMsPracticalGuide",
     "url": "https://github.com/AI-in-Health/MedLLMsPracticalGuide",
@@ -166,42 +290,6 @@
     }
   },
   {
-    "full_name": "kaapana/kaapana",
-    "name": "kaapana",
-    "url": "https://github.com/kaapana/kaapana",
-    "description": "Kaapana is an open source toolkit for state of the art platform provisioning in the field of medical data analysis. The applications comprise AI-based workflows and federated learning scenarios with a focus on radiological and radiotherapeutic imaging. The name Kaapana comes from the Hawaiian word kaʻāpana, meaning \"distributor\" or \"part\".",
-    "language": "Python",
-    "stars": 282,
-    "forks": 69,
-    "open_issues": 1,
-    "updated_at": "2026-12-08T14:28:55Z",
-    "pushed_at": "2026-12-08T16:31:23Z",
-    "topics": [
-      "ai",
-      "cloud-computing",
-      "imaging",
-      "kubernetes",
-      "medical-image-processing",
-      "medical-imaging",
-      "platform"
-    ],
-    "application_area": "医学影像",
-    "score": 24.57,
-    "evidence_terms": {
-      "ml": [
-        "machine learning",
-        "deep learning",
-        "radiomics"
-      ],
-      "medical": [
-        "medical",
-        "clinical",
-        "imaging",
-        "cancer"
-      ]
-    }
-  },
-  {
     "full_name": "liliu-avril/Awesome-Segment-Anything",
     "name": "Awesome-Segment-Anything",
     "url": "https://github.com/liliu-avril/Awesome-Segment-Anything",
@@ -224,6 +312,43 @@
       "medical": [
         "medical",
         "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "growingdatafoundation/awesome-agriculture",
+    "name": "awesome-agriculture",
+    "url": "https://github.com/growingdatafoundation/awesome-agriculture",
+    "description": "Open source technology for agriculture, farming, and gardening",
+    "language": "HTML",
+    "stars": 1934,
+    "forks": 286,
+    "open_issues": 0,
+    "updated_at": "2026-12-08T23:39:08Z",
+    "pushed_at": "2026-12-09T00:13:35Z",
+    "topics": [
+      "agricultural",
+      "agriculture",
+      "awesome",
+      "awesome-list",
+      "crop",
+      "farm",
+      "farming",
+      "gardening",
+      "grower",
+      "plants",
+      "soil",
+      "weather"
+    ],
+    "application_area": "医学影像",
+    "score": 24.43,
+    "evidence_terms": {
+      "ml": [
+        "machine learning"
+      ],
+      "medical": [
+        "pathology",
+        "disease"
       ]
     }
   },
@@ -261,107 +386,37 @@
     }
   },
   {
-    "full_name": "david-xinyuwei/david-share",
-    "name": "david-share",
-    "url": "https://github.com/david-xinyuwei/david-share",
-    "description": "AI Agents & Deep Learning: code, benchmarks and explainers. Building and operating agents on Microsoft Foundry and Azure; fine-tuning, inference optimization, precision and GPU benchmarks on NVIDIA and AMD; multimodal models.",
+    "full_name": "utkukose/ai-cardiology-tkd-NB-lecture",
+    "name": "ai-cardiology-tkd-NB-lecture",
+    "url": "https://github.com/utkukose/ai-cardiology-tkd-NB-lecture",
+    "description": "Artificial intelligence with Python for cardiologists, Turkish Society of Cardiology: 11 weeks of lecture pages, interactive labs, Jupyter notebooks and PDF notes. | Kardiyologlar için Python ile yapay zekâ, Türk Kardiyoloji Derneği: 11 haftalık ders sayfaları, etkileşimli lablar, Jupyter defterleri ve PDF ders notları.",
     "language": "Jupyter Notebook",
-    "stars": 450,
-    "forks": 93,
-    "open_issues": 1,
-    "updated_at": "2026-12-08T01:54:36Z",
-    "pushed_at": "2026-12-09T05:47:18Z",
-    "topics": [
-      "ai-agents",
-      "azure",
-      "deep-learning",
-      "fine-tuning",
-      "gpu",
-      "inference-optimization",
-      "llm",
-      "microsoft-foundry",
-      "multimodal",
-      "quantization"
-    ],
-    "application_area": "医学影像",
-    "score": 22.83,
-    "evidence_terms": {
-      "ml": [
-        "deep learning",
-        "llm"
-      ],
-      "medical": [
-        "medical",
-        "imaging"
-      ]
-    }
-  },
-  {
-    "full_name": "ImagingDataCommons/highdicom",
-    "name": "highdicom",
-    "url": "https://github.com/ImagingDataCommons/highdicom",
-    "description": "High-level DICOM abstractions for the Python programming language",
-    "language": "Python",
-    "stars": 246,
-    "forks": 68,
-    "open_issues": 31,
-    "updated_at": "2026-11-25T14:44:02Z",
-    "pushed_at": "2026-12-09T01:50:44Z",
-    "topics": [
-      "dicom",
-      "numpy",
-      "pydicom",
-      "python3",
-      "typehints"
-    ],
-    "application_area": "医学影像",
-    "score": 22.47,
-    "evidence_terms": {
-      "ml": [
-        "machine learning",
-        "radiomics",
-        "computer vision"
-      ],
-      "medical": [
-        "clinical",
-        "radiology",
-        "imaging",
-        "pathology",
-        "cancer"
-      ]
-    }
-  },
-  {
-    "full_name": "fregu856/papers",
-    "name": "papers",
-    "url": "https://github.com/fregu856/papers",
-    "description": "I categorize, annotate and write comments for all research papers I read (600+ papers since 2018).",
-    "language": "",
-    "stars": 415,
-    "forks": 55,
+    "stars": 5,
+    "forks": 0,
     "open_issues": 0,
-    "updated_at": "2026-11-10T10:14:41Z",
-    "pushed_at": "2026-12-06T15:03:35Z",
+    "updated_at": "2026-11-30T01:42:41Z",
+    "pushed_at": "2026-12-06T16:09:12Z",
     "topics": [
-      "computer-vision",
+      "artificial-intelligence",
+      "cardiology",
+      "clinical-decision-support",
       "deep-learning",
+      "derin-ogrenme",
+      "ecg",
+      "echocardiography",
+      "explainable-ai",
+      "kardiyoloji",
       "machine-learning",
-      "papers"
+      "makine-ogrenmesi",
+      "medical-ai",
+      "medical-education",
+      "prompt-engineering",
+      "python",
+      "saglikta-yapay-zeka",
+      "yapay-zeka"
     ],
-    "application_area": "医学影像",
-    "score": 19.3,
-    "evidence_terms": {
-      "ml": [
-        "deep learning",
-        "foundation model"
-      ],
-      "medical": [
-        "medicine",
-        "clinical",
-        "pathology",
-        "survival"
-      ]
-    }
+    "application_area": "综合医学机器学习",
+    "score": 7.83
   },
   {
     "full_name": "ANTsX/ANTsTorch",
