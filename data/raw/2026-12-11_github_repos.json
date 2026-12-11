@@ -1,0 +1,394 @@
+[
+  {
+    "full_name": "vanshb03/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/vanshb03/Summer2027-Internships",
+    "description": "Collection of Summer, Fall, Spring 2027 tech internships!",
+    "language": "",
+    "stars": 9232,
+    "forks": 313,
+    "open_issues": 2,
+    "updated_at": "2026-12-10T08:40:33Z",
+    "pushed_at": "2026-12-11T00:42:39Z",
+    "topics": [
+      "fall-2025",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "job-search",
+      "job-search-tools",
+      "jobs",
+      "spring-2027",
+      "summer",
+      "summer-2027",
+      "university",
+      "winter-2026",
+      "winternship"
+    ],
+    "application_area": "医学影像",
+    "score": 31.01,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "artificial intelligence",
+        "llm",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "patient",
+        "omics"
+      ]
+    }
+  },
+  {
+    "full_name": "SimplifyJobs/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+    "language": "Python",
+    "stars": 48598,
+    "forks": 3266,
+    "open_issues": 63,
+    "updated_at": "2026-12-10T20:48:44Z",
+    "pushed_at": "2026-12-11T00:32:57Z",
+    "topics": [
+      "data-science",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "interview-preparation",
+      "jobs",
+      "software-engineering",
+      "university"
+    ],
+    "application_area": "医学影像",
+    "score": 30.82,
+    "evidence_terms": {
+      "ml": [
+        "machine learning"
+      ],
+      "medical": [
+        "medical"
+      ]
+    }
+  },
+  {
+    "full_name": "Project-MONAI/MONAI",
+    "name": "MONAI",
+    "url": "https://github.com/Project-MONAI/MONAI",
+    "description": "AI Toolkit for Healthcare Imaging",
+    "language": "Python",
+    "stars": 8911,
+    "forks": 1763,
+    "open_issues": 562,
+    "updated_at": "2026-12-10T23:58:56Z",
+    "pushed_at": "2026-12-10T22:04:18Z",
+    "topics": [
+      "deep-learning",
+      "healthcare-imaging",
+      "medical-image-computing",
+      "medical-image-processing",
+      "monai",
+      "python3",
+      "pytorch"
+    ],
+    "application_area": "医学影像",
+    "score": 29.87,
+    "evidence_terms": {
+      "ml": [
+        "deep learning"
+      ],
+      "medical": [
+        "medical",
+        "clinical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "NVIDIA/skills",
+    "name": "skills",
+    "url": "https://github.com/NVIDIA/skills",
+    "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
+    "language": "Python",
+    "stars": 4422,
+    "forks": 608,
+    "open_issues": 28,
+    "updated_at": "2026-12-10T22:26:16Z",
+    "pushed_at": "2026-12-10T22:00:06Z",
+    "topics": [
+      "agent-skills",
+      "agentic-ai",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "coding-agents",
+      "cuda",
+      "developer-tools",
+      "llm",
+      "omniverse",
+      "physical-ai",
+      "rag",
+      "robotics",
+      "simulation"
+    ],
+    "application_area": "病理与组学",
+    "score": 26.36,
+    "evidence_terms": {
+      "ml": [
+        "llm"
+      ],
+      "medical": [
+        "genomics"
+      ]
+    }
+  },
+  {
+    "full_name": "ANTsX/ANTs",
+    "name": "ANTs",
+    "url": "https://github.com/ANTsX/ANTs",
+    "description": "Advanced Normalization Tools (ANTs)",
+    "language": "C++",
+    "stars": 1515,
+    "forks": 413,
+    "open_issues": 101,
+    "updated_at": "2026-12-09T11:08:45Z",
+    "pushed_at": "2026-12-10T20:57:22Z",
+    "topics": [
+      "image-registration",
+      "image-segmentation",
+      "medical-image-processing",
+      "neuroimaging"
+    ],
+    "application_area": "医学影像",
+    "score": 25.71,
+    "evidence_terms": {
+      "ml": [
+        "deep learning"
+      ],
+      "medical": [
+        "medical",
+        "imaging",
+        "disease"
+      ]
+    }
+  },
+  {
+    "full_name": "albumentations-team/AlbumentationsX",
+    "name": "AlbumentationsX",
+    "url": "https://github.com/albumentations-team/AlbumentationsX",
+    "description": "Image augmentation for computer vision. AGPL-3.0-only or commercial licensing.",
+    "language": "Python",
+    "stars": 609,
+    "forks": 48,
+    "open_issues": 25,
+    "updated_at": "2026-12-10T07:23:04Z",
+    "pushed_at": "2026-12-11T00:35:17Z",
+    "topics": [
+      "3d",
+      "augmentation",
+      "bounding-box",
+      "computer-vision",
+      "data-augmentation",
+      "deep-learning",
+      "deeplearning",
+      "image-augmentation",
+      "image-classification",
+      "image-processing",
+      "image-segmentations",
+      "instance-segmentation",
+      "keypoint-detection",
+      "machine-learning",
+      "medical-imaging",
+      "object-detection",
+      "python",
+      "pytorch",
+      "segmentation",
+      "tensorflow"
+    ],
+    "application_area": "医学影像",
+    "score": 25.68,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "ANTsX/ANTsPy",
+    "name": "ANTsPy",
+    "url": "https://github.com/ANTsX/ANTsPy",
+    "description": "A fast medical imaging analysis library in Python with algorithms for registration, segmentation, and more.",
+    "language": "Python",
+    "stars": 894,
+    "forks": 189,
+    "open_issues": 50,
+    "updated_at": "2026-12-10T15:36:26Z",
+    "pushed_at": "2026-12-10T20:43:40Z",
+    "topics": [
+      "medical-imaging",
+      "neuroimaging",
+      "python"
+    ],
+    "application_area": "医学影像",
+    "score": 24.43,
+    "evidence_terms": {
+      "ml": [
+        "deep learning"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "liliu-avril/Awesome-Segment-Anything",
+    "name": "Awesome-Segment-Anything",
+    "url": "https://github.com/liliu-avril/Awesome-Segment-Anything",
+    "description": "This repository is for the first comprehensive survey on Meta AI's Segment Anything Model (SAM).",
+    "language": "",
+    "stars": 1231,
+    "forks": 78,
+    "open_issues": 0,
+    "updated_at": "2026-12-06T21:44:49Z",
+    "pushed_at": "2026-12-10T13:12:56Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 24.24,
+    "evidence_terms": {
+      "ml": [
+        "artificial intelligence",
+        "foundation model",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "imteekay/machine-learning-research",
+    "name": "machine-learning-research",
+    "url": "https://github.com/imteekay/machine-learning-research",
+    "description": "✨ AI/ML Research",
+    "language": "Jupyter Notebook",
+    "stars": 459,
+    "forks": 53,
+    "open_issues": 0,
+    "updated_at": "2026-12-10T21:06:06Z",
+    "pushed_at": "2026-12-10T12:57:35Z",
+    "topics": [
+      "data-science",
+      "deep-learning",
+      "machine-learning",
+      "python",
+      "science"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 23.85,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence",
+        "computer vision"
+      ],
+      "medical": [
+        "clinical",
+        "cancer"
+      ]
+    }
+  },
+  {
+    "full_name": "dermatologist/pyomop",
+    "name": "pyomop",
+    "url": "https://github.com/dermatologist/pyomop",
+    "description": "Python package for managing OHDSI clinical data models. Includes support for LLM based plain text queries, MCP server and FHIR import.",
+    "language": "Python",
+    "stars": 69,
+    "forks": 12,
+    "open_issues": 22,
+    "updated_at": "2026-11-22T22:19:36Z",
+    "pushed_at": "2026-12-10T23:14:20Z",
+    "topics": [
+      "cdm",
+      "clinical-trials",
+      "datawarehouse",
+      "hacktoberfest",
+      "health-data-analysis",
+      "health-informatics",
+      "llm",
+      "ohdsi",
+      "python",
+      "text-to-sql"
+    ],
+    "application_area": "临床文本与大模型",
+    "score": 13.28
+  },
+  {
+    "full_name": "ANTsX/ANTsTorch",
+    "name": "ANTsTorch",
+    "url": "https://github.com/ANTsX/ANTsTorch",
+    "description": "Processing and deep learning utilities for quantitative medical imaging with PyTorch",
+    "language": "Python",
+    "stars": 7,
+    "forks": 7,
+    "open_issues": 3,
+    "updated_at": "2026-11-09T23:43:00Z",
+    "pushed_at": "2026-12-10T20:07:38Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 7.34
+  },
+  {
+    "full_name": "NicoGAroz/Data_processes_group10",
+    "name": "Data_processes_group10",
+    "url": "https://github.com/NicoGAroz/Data_processes_group10",
+    "description": "Machine learning models to predict postoperative ICU admission using preoperative clinical data from the EPIC MOVER dataset.",
+    "language": "Jupyter Notebook",
+    "stars": 0,
+    "forks": 1,
+    "open_issues": 0,
+    "updated_at": "2026-12-01T20:54:59Z",
+    "pushed_at": "2026-12-10T19:02:35Z",
+    "topics": [],
+    "application_area": "综合医学机器学习",
+    "score": 5.17
+  },
+  {
+    "full_name": "Sumitkc74/CarePolicyGuard",
+    "name": "CarePolicyGuard",
+    "url": "https://github.com/Sumitkc74/CarePolicyGuard",
+    "description": "Multi-agent AI system that checks patient records against Medicare coverage criteria (NCD/LCD) for prior-authorization review, with deterministic verification and calibrated human deferral.",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-19T23:18:37Z",
+    "pushed_at": "2026-12-10T23:37:00Z",
+    "topics": [
+      "fastapi",
+      "fhir",
+      "healthcare",
+      "llm-evaluation",
+      "medicare",
+      "multi-agent-ai",
+      "prior-authorization",
+      "python",
+      "rag"
+    ],
+    "application_area": "临床文本与大模型",
+    "score": 3.8
+  }
+]
