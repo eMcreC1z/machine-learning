@@ -1,0 +1,602 @@
+[
+  {
+    "full_name": "SimplifyJobs/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+    "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+    "language": "Python",
+    "stars": 48651,
+    "forks": 3268,
+    "open_issues": 63,
+    "updated_at": "2026-12-14T23:52:24Z",
+    "pushed_at": "2026-12-15T00:32:48Z",
+    "topics": [
+      "data-science",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "interview-preparation",
+      "jobs",
+      "software-engineering",
+      "university"
+    ],
+    "application_area": "药物与转化",
+    "score": 30.82,
+    "evidence_terms": {
+      "ml": [
+        "machine learning"
+      ],
+      "medical": [
+        "medical"
+      ]
+    }
+  },
+  {
+    "full_name": "vanshb03/Summer2027-Internships",
+    "name": "Summer2027-Internships",
+    "url": "https://github.com/vanshb03/Summer2027-Internships",
+    "description": "Collection of Summer, Fall, Spring 2027 tech internships!",
+    "language": "",
+    "stars": 9243,
+    "forks": 312,
+    "open_issues": 2,
+    "updated_at": "2026-12-14T22:13:31Z",
+    "pushed_at": "2026-12-15T00:40:29Z",
+    "topics": [
+      "fall-2025",
+      "fall-2026",
+      "github",
+      "internship",
+      "internships",
+      "job-search",
+      "job-search-tools",
+      "jobs",
+      "spring-2027",
+      "summer",
+      "summer-2027",
+      "university",
+      "winter-2026",
+      "winternship"
+    ],
+    "application_area": "医学影像",
+    "score": 28.21,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "leipzig/awesome-reproducible-research",
+    "name": "awesome-reproducible-research",
+    "url": "https://github.com/leipzig/awesome-reproducible-research",
+    "description": "A curated list of reproducible research case studies, projects, tutorials, and media",
+    "language": "Python",
+    "stars": 418,
+    "forks": 75,
+    "open_issues": 36,
+    "updated_at": "2026-12-02T18:40:10Z",
+    "pushed_at": "2026-12-14T18:14:31Z",
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "reproducibility",
+      "reproducible-analysis",
+      "reproducible-research",
+      "reproducible-science",
+      "reproducible-workflows"
+    ],
+    "application_area": "医学影像",
+    "score": 26.2,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence",
+        "nlp"
+      ],
+      "medical": [
+        "medicine",
+        "clinical",
+        "radiology",
+        "imaging",
+        "genomics",
+        "disease"
+      ]
+    }
+  },
+  {
+    "full_name": "ANTsX/ANTs",
+    "name": "ANTs",
+    "url": "https://github.com/ANTsX/ANTs",
+    "description": "Advanced Normalization Tools (ANTs)",
+    "language": "C++",
+    "stars": 1517,
+    "forks": 413,
+    "open_issues": 98,
+    "updated_at": "2026-12-13T12:21:31Z",
+    "pushed_at": "2026-12-14T22:51:12Z",
+    "topics": [
+      "image-registration",
+      "image-segmentation",
+      "medical-image-processing",
+      "neuroimaging"
+    ],
+    "application_area": "医学影像",
+    "score": 25.71,
+    "evidence_terms": {
+      "ml": [
+        "deep learning"
+      ],
+      "medical": [
+        "medical",
+        "imaging",
+        "disease"
+      ]
+    }
+  },
+  {
+    "full_name": "albumentations-team/AlbumentationsX",
+    "name": "AlbumentationsX",
+    "url": "https://github.com/albumentations-team/AlbumentationsX",
+    "description": "Image augmentation for computer vision. AGPL-3.0-only or commercial licensing.",
+    "language": "Python",
+    "stars": 611,
+    "forks": 48,
+    "open_issues": 37,
+    "updated_at": "2026-12-14T16:52:18Z",
+    "pushed_at": "2026-12-15T00:48:54Z",
+    "topics": [
+      "3d",
+      "augmentation",
+      "bounding-box",
+      "computer-vision",
+      "data-augmentation",
+      "deep-learning",
+      "deeplearning",
+      "image-augmentation",
+      "image-classification",
+      "image-processing",
+      "image-segmentations",
+      "instance-segmentation",
+      "keypoint-detection",
+      "machine-learning",
+      "medical-imaging",
+      "object-detection",
+      "python",
+      "pytorch",
+      "segmentation",
+      "tensorflow"
+    ],
+    "application_area": "医学影像",
+    "score": 25.68,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "valeman/awesome-conformal-prediction",
+    "name": "awesome-conformal-prediction",
+    "url": "https://github.com/valeman/awesome-conformal-prediction",
+    "description": "A professionally curated list of awesome Conformal Prediction videos, tutorials, books, papers, PhD and MSc theses, articles and open-source libraries.",
+    "language": "",
+    "stars": 1355,
+    "forks": 124,
+    "open_issues": 8,
+    "updated_at": "2026-12-11T22:08:56Z",
+    "pushed_at": "2026-12-11T20:58:11Z",
+    "topics": [
+      "ai",
+      "awesome",
+      "awesome-list",
+      "conformal-prediction",
+      "datascience",
+      "deeplearning",
+      "explainable-ai",
+      "machine-learning",
+      "machinelearning",
+      "probability",
+      "probability-distribution",
+      "probability-distributions",
+      "python",
+      "r",
+      "robust-ml",
+      "statistics",
+      "uncertainty",
+      "uncertainty-estimation",
+      "uncertainty-quantification"
+    ],
+    "application_area": "医学影像",
+    "score": 25.65,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "llm",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "clinical",
+        "diagnosis"
+      ]
+    }
+  },
+  {
+    "full_name": "zapplyjobs/awesome-ml-internships-2027",
+    "name": "awesome-ml-internships-2027",
+    "url": "https://github.com/zapplyjobs/awesome-ml-internships-2027",
+    "description": "Live AI and machine learning internships for students, refreshed through the Zapply job pipeline.",
+    "language": "",
+    "stars": 479,
+    "forks": 39,
+    "open_issues": 0,
+    "updated_at": "2026-12-11T06:26:16Z",
+    "pushed_at": "2026-12-15T00:49:33Z",
+    "topics": [
+      "ai-internships",
+      "awesome-list",
+      "awesome-resources",
+      "data-science",
+      "data-science-internships",
+      "internships",
+      "machine-learning",
+      "machine-learning-internships"
+    ],
+    "application_area": "医学影像",
+    "score": 25.1,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence",
+        "llm",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging",
+        "genomics"
+      ]
+    }
+  },
+  {
+    "full_name": "liliu-avril/Awesome-Segment-Anything",
+    "name": "Awesome-Segment-Anything",
+    "url": "https://github.com/liliu-avril/Awesome-Segment-Anything",
+    "description": "This repository is for the first comprehensive survey on Meta AI's Segment Anything Model (SAM).",
+    "language": "",
+    "stars": 1232,
+    "forks": 78,
+    "open_issues": 0,
+    "updated_at": "2026-12-14T04:15:57Z",
+    "pushed_at": "2026-12-13T00:57:11Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 24.81,
+    "evidence_terms": {
+      "ml": [
+        "artificial intelligence",
+        "foundation model",
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "databricks-industry-solutions/pixels",
+    "name": "pixels",
+    "url": "https://github.com/databricks-industry-solutions/pixels",
+    "description": "Facilitates simple large scale processing of HLS Medical images, documents, zip files. OHIF Viewer, 2 segmentation models and interactive learning.",
+    "language": "JavaScript",
+    "stars": 433,
+    "forks": 142,
+    "open_issues": 72,
+    "updated_at": "2026-12-07T16:08:15Z",
+    "pushed_at": "2026-12-14T14:02:13Z",
+    "topics": [
+      "dicom",
+      "fair-data",
+      "hls",
+      "medical-imaging"
+    ],
+    "application_area": "医学影像",
+    "score": 24.58,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning"
+      ],
+      "medical": [
+        "medical",
+        "patient",
+        "imaging",
+        "pathology"
+      ]
+    }
+  },
+  {
+    "full_name": "ANTsX/ANTsPy",
+    "name": "ANTsPy",
+    "url": "https://github.com/ANTsX/ANTsPy",
+    "description": "A fast medical imaging analysis library in Python with algorithms for registration, segmentation, and more.",
+    "language": "Python",
+    "stars": 895,
+    "forks": 189,
+    "open_issues": 46,
+    "updated_at": "2026-12-11T10:12:22Z",
+    "pushed_at": "2026-12-14T22:49:43Z",
+    "topics": [
+      "medical-imaging",
+      "neuroimaging",
+      "python"
+    ],
+    "application_area": "医学影像",
+    "score": 24.0,
+    "evidence_terms": {
+      "ml": [
+        "deep learning"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "imteekay/machine-learning-research",
+    "name": "machine-learning-research",
+    "url": "https://github.com/imteekay/machine-learning-research",
+    "description": "✨ AI/ML Research",
+    "language": "Jupyter Notebook",
+    "stars": 462,
+    "forks": 53,
+    "open_issues": 0,
+    "updated_at": "2026-12-14T14:45:02Z",
+    "pushed_at": "2026-12-14T17:25:41Z",
+    "topics": [
+      "data-science",
+      "deep-learning",
+      "machine-learning",
+      "python",
+      "science"
+    ],
+    "application_area": "综合医学机器学习",
+    "score": 23.86,
+    "evidence_terms": {
+      "ml": [
+        "machine learning",
+        "deep learning",
+        "artificial intelligence",
+        "computer vision"
+      ],
+      "medical": [
+        "clinical",
+        "cancer"
+      ]
+    }
+  },
+  {
+    "full_name": "best-of-ai/best-of-ai",
+    "name": "best-of-ai",
+    "url": "https://github.com/best-of-ai/best-of-ai",
+    "description": "A curated list of best ai tools",
+    "language": "HTML",
+    "stars": 827,
+    "forks": 180,
+    "open_issues": 222,
+    "updated_at": "2026-12-14T20:40:42Z",
+    "pushed_at": "2026-12-14T13:05:48Z",
+    "topics": [
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "ai-assistant",
+      "ai-chatbot",
+      "ai-engineering",
+      "ai-tools",
+      "ai-tools-directory",
+      "awesome",
+      "awesome-ai",
+      "awesome-ai-agents",
+      "awesome-ai-tools",
+      "awesome-list",
+      "awesome-skills",
+      "best-ai-tools",
+      "best-of-ai",
+      "bestofai",
+      "free-ai-tools",
+      "top-ai-tools"
+    ],
+    "application_area": "医学影像",
+    "score": 22.66,
+    "evidence_terms": {
+      "ml": [
+        "computer vision"
+      ],
+      "medical": [
+        "medical",
+        "imaging"
+      ]
+    }
+  },
+  {
+    "full_name": "fregu856/papers",
+    "name": "papers",
+    "url": "https://github.com/fregu856/papers",
+    "description": "I categorize, annotate and write comments for all research papers I read (600+ papers since 2018).",
+    "language": "",
+    "stars": 415,
+    "forks": 55,
+    "open_issues": 0,
+    "updated_at": "2026-11-10T10:14:41Z",
+    "pushed_at": "2026-12-13T15:56:42Z",
+    "topics": [
+      "computer-vision",
+      "deep-learning",
+      "machine-learning",
+      "papers"
+    ],
+    "application_area": "医学影像",
+    "score": 18.44,
+    "evidence_terms": {
+      "ml": [
+        "deep learning",
+        "foundation model"
+      ],
+      "medical": [
+        "medicine",
+        "pathology",
+        "cancer",
+        "survival"
+      ]
+    }
+  },
+  {
+    "full_name": "Nanboy-Ronan/awesome-medical-ai-papers",
+    "name": "awesome-medical-ai-papers",
+    "url": "https://github.com/Nanboy-Ronan/awesome-medical-ai-papers",
+    "description": "Curated medical AI and healthcare AI papers from major CS/AI conferences, with reproducible publication-share, ICLR decision-rate, and topic-trend studies for 2023–2025.",
+    "language": "Python",
+    "stars": 1,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-12-08T06:22:41Z",
+    "pushed_at": "2026-12-15T00:29:01Z",
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "brain-computer-interface",
+      "clinical-nlp",
+      "computational-pathology",
+      "conference-papers",
+      "cvpr",
+      "eeg",
+      "healthcare-ai",
+      "iclr",
+      "icml",
+      "medical-ai",
+      "medical-imaging",
+      "medical-llm",
+      "neurips",
+      "open-data",
+      "research-papers",
+      "research-trends"
+    ],
+    "application_area": "医学影像",
+    "score": 9.55
+  },
+  {
+    "full_name": "alfiya-ansari-42/Hybrid-Explainable-AI-Framework-for-EHR-Data-Repair",
+    "name": "Hybrid-Explainable-AI-Framework-for-EHR-Data-Repair",
+    "url": "https://github.com/alfiya-ansari-42/Hybrid-Explainable-AI-Framework-for-EHR-Data-Repair",
+    "description": "Hybrid explainable AI framework for automated EHR data-quality assessment and repair: 7 error categories, rule-based, statistical and LLM-based repair, Human-in-the-Loop control and full audit trail. M.Sc. thesis, University of Koblenz.",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-12-14T19:06:00Z",
+    "pushed_at": "2026-12-14T19:08:20Z",
+    "topics": [],
+    "application_area": "临床预测",
+    "score": 7.6
+  },
+  {
+    "full_name": "DeepakGude/Uveal-Melanoma-Survival-Analysis",
+    "name": "Uveal-Melanoma-Survival-Analysis",
+    "url": "https://github.com/DeepakGude/Uveal-Melanoma-Survival-Analysis",
+    "description": "Survival analysis and machine learning using TCGA genomic and clinical data to evaluate predictors of uveal melanoma progression.",
+    "language": "Jupyter Notebook",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-12-13T23:45:22Z",
+    "pushed_at": "2026-12-14T00:00:03Z",
+    "topics": [
+      "bioinformatics",
+      "cancer-research",
+      "capstone-project",
+      "cox-regression",
+      "data-science",
+      "genomics",
+      "jupyter-notebook",
+      "machine-learning",
+      "python",
+      "survival-analysis",
+      "tcga",
+      "uveal-melanoma"
+    ],
+    "application_area": "临床预测",
+    "score": 7.46
+  },
+  {
+    "full_name": "ANTsX/ANTsTorch",
+    "name": "ANTsTorch",
+    "url": "https://github.com/ANTsX/ANTsTorch",
+    "description": "Processing and deep learning utilities for quantitative medical imaging with PyTorch",
+    "language": "Python",
+    "stars": 7,
+    "forks": 7,
+    "open_issues": 3,
+    "updated_at": "2026-11-09T23:43:00Z",
+    "pushed_at": "2026-12-14T23:22:22Z",
+    "topics": [],
+    "application_area": "医学影像",
+    "score": 6.77
+  },
+  {
+    "full_name": "annethsivakumar/Beyond-Accuracy-Fairness-in-Hospital-Readmission-Prediction",
+    "name": "Beyond-Accuracy-Fairness-in-Hospital-Readmission-Prediction",
+    "url": "https://github.com/annethsivakumar/Beyond-Accuracy-Fairness-in-Hospital-Readmission-Prediction",
+    "description": "A machine learning fairness study evaluating demographic disparities, predictive performance, calibration, and bias mitigation in hospital readmission prediction across the Diabetes 130-US Hospitals and MIMIC-IV datasets.",
+    "language": "Jupyter Notebook",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-12-14T20:03:07Z",
+    "pushed_at": "2026-12-14T20:14:07Z",
+    "topics": [],
+    "application_area": "综合医学机器学习",
+    "score": 6.0
+  },
+  {
+    "full_name": "ludvigalden/ehr-omop-meds-femr",
+    "name": "ehr-omop-meds-femr",
+    "url": "https://github.com/ludvigalden/ehr-omop-meds-femr",
+    "description": "Machine learning and data engineering for a pipeline for electronic health records (EHR) → OMOP CDM → MEDS/FEMR → CLMBR-T Base",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "updated_at": "2026-11-06T12:13:20Z",
+    "pushed_at": "2026-12-14T18:00:27Z",
+    "topics": [
+      "clmbr",
+      "data-engineering",
+      "ehr",
+      "etl-pipeline",
+      "femr",
+      "machine-learning",
+      "meds",
+      "omop-cdm"
+    ],
+    "application_area": "临床预测",
+    "score": 1.8
+  }
+]
